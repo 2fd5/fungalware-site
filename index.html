@@ -91,7 +91,7 @@ footer .wrap{padding-block:0}
 .hero .release{font-size:15px;color:var(--ink);background:var(--paper);padding:5px 10px;border-radius:2px;width:max-content;max-width:100%;margin:0}
 .reel{background:var(--goo)}
 .reel .wrap{padding-block:32px}
-.player{max-width:100%;aspect-ratio:16/9;border-radius:3px;overflow:hidden;box-shadow:6px 8px 0 rgba(0,0,0,.35);background:#000}
+.player{position:relative;max-width:100%;aspect-ratio:16/9;border-radius:3px;overflow:hidden;box-shadow:6px 8px 0 rgba(0,0,0,.35);background:#000}
 .player video{display:block;width:100%;height:100%;object-fit:contain}
 .reel .cap{margin:12px 0 0;font-size:14px;color:#e9e4f2;max-width:none}
 .reel .cap a{color:var(--cream)}
@@ -100,6 +100,14 @@ footer .wrap{padding-block:0}
 .cap-section .facts{margin-bottom:20px}
 .gallery-title{margin:0 0 16px}
 .shots a:hover img{outline:3px solid var(--teal)}
+.player .nav{position:absolute;z-index:1;top:50%;transform:translateY(-50%);width:48px;height:64px;border:0;border-radius:2px;background:rgba(36,29,51,.72);color:var(--cream);font:400 40px/1 var(--brand);cursor:pointer;opacity:0;transition:opacity .2s}
+.player .prev{left:10px}.player .next{right:10px}
+.player:hover .nav,.player .nav:focus-visible{opacity:1}
+@media (hover:none){.player .nav{opacity:.85;width:40px;height:52px;font-size:32px}}
+.player .dots{position:absolute;left:0;right:0;top:10px;display:flex;justify-content:center;gap:8px}
+.player .dots button{width:12px;height:12px;padding:0;border:2px solid var(--cream);border-radius:50%;background:transparent;cursor:pointer}
+.player .dots button[aria-pressed=true]{background:var(--cream)}
+.reel .cap{margin:12px 0 0;font-size:14px;color:#c9bfe0;max-width:none}
 /* Screenshots: fresh captures from the game, no HUD. */
 .shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .shots img{display:block;width:100%;height:auto;border-radius:3px}
@@ -126,7 +134,7 @@ footer .wrap{padding-block:0}
       <img class="art" src="img/moving-oasis-key-art.jpg" alt="A chunky teal water tank sprays living black goo back from a desert oasis while a sparrow and a squirrel pull a fennec fox free; a rusty tanker and a toothed machine loom behind.">
       <div class="over">
         <img class="logo" src="img/moving-oasis-logo.png" alt="Moving Oasis">
-        <p class="line">Drive a water tank across a world drowned in living goo, and grow it back to life.</p>
+        <p class="line">Drive a tracked water tank against swarms of living black goo.</p>
         <div class="cta">
           <a class="pill" href="https://store.steampowered.com/app/4529580/Moving_Oasis/">Play the free demo</a>
           <a class="pill ghost" href="#game">About the game</a>
@@ -136,27 +144,29 @@ footer .wrap{padding-block:0}
       </div>
     </section>
 
-    <section class="reel" aria-label="Moving Oasis trailer">
+    <section class="reel" aria-label="Moving Oasis gameplay reel">
       <div class="wrap">
-        <div class="player">
-          <video class="game-trailer" muted loop playsinline controls preload="metadata" poster="press/moving-oasis/poster.jpg" aria-label="Moving Oasis gameplay trailer" src="press/moving-oasis/trailer.mp4"></video>
+        <div class="player" data-clips="wash oasis water swarm defend night">
+          <video class="game-trailer" muted playsinline controls preload="metadata" poster="video/wash.jpg" aria-label="Moving Oasis gameplay, development footage"></video>
+          <button class="nav prev" type="button" aria-label="Previous clip">&#8249;</button>
+          <button class="nav next" type="button" aria-label="Next clip">&#8250;</button>
+          <div class="dots" role="group" aria-label="Clips"></div>
         </div>
-        <p class="cap">Moving Oasis gameplay trailer · December 2026. <a href="press/moving-oasis/trailer.mp4" download>Download video</a></p>
+        <p class="cap">Gameplay from the current build, December 2026. Work in progress. <a href="press/moving-oasis/#trailer">Watch the full trailer</a>.</p>
       </div>
     </section>
 
     <section id="game" class="wrap game">
       <div>
         <h2>Moving Oasis</h2>
-        <p>A black goo is pouring out of a beached oil tanker and swallowing the land. You drive the one thing that can push it back: a water tank with a big brass nozzle.</p>
-        <p>Water is a force here. Aim the jet and the goo is shoved away, leaving clean wet ground where plants take hold. Wake sleeping mushroom towns, link them with threads of mycelium so they share their water, and help the land fight back.</p>
-        <div class="features">
-          <div><h3>Spray the goo back</h3><p>A jet you can feel: push, wash, soak and grow.</p></div>
-          <div><h3>Wake the fungal cities</h3><p>Grow them and join them into one living network.</p></div>
-          <div><h3>Save the critters</h3><p>Small animals get caught where the goo spreads. Wash them free.</p></div>
-        </div>
+        <p>A rusting oil tanker lies beached in the dunes. Living black goo pours from its hull and spreads across the land. You drive a tracked water tank fitted with a big brass nozzle. Water pushes the goo back.</p>
+        <p>The ground underneath is still alive.</p>
+        <p>The goo moves on its own. It swarms, hunts, and attacks the towns at night. The fighting is fierce. During the quieter days, you have time to prepare.</p>
+        <p>Wet ground turns green, and green ground pushes into the goo at its edges. Where you water matters.</p>
+        <p>Mushroom towns sleep in the dry hollows. Wake them, connect them with mycelium, and build towers to defend them when the goo returns.</p>
+        <p>Small animals still live among the dunes.</p>
         <ul class="facts">
-          <li>Single player</li><li>PC and Steam Deck</li><li>Mouse, keyboard or controller</li><li>Full game planned for 2027</li>
+          <li>Single player</li><li>PC and Steam Deck</li><li>Mouse, keyboard or controller</li><li>English and Polish</li>
         </ul>
       </div>
       <img class="tall" src="img/moving-oasis-tall.jpg" alt="Moving Oasis key art: the teal tank up close, its headlights like friendly eyes, spraying goo back beside mushroom towers and a rusty ship.">
@@ -165,12 +175,12 @@ footer .wrap{padding-block:0}
     <section class="wrap" aria-label="Moving Oasis screenshots">
       <h3 class="gallery-title">Moving Oasis · Screenshots</h3>
       <div class="shots">
-        <a href="press/moving-oasis/screenshots/04-night-hit.png"><img src="img/screens/night-hit.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="At night the tank sprays a long arc of water into glowing red goo creatures around a mushroom town."></a>
-        <a href="press/moving-oasis/screenshots/02-city-wakes.png"><img src="img/screens/city-wakes.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="The tank waters a mushroom town in the sand as green rings spread out from it."></a>
-        <a href="press/moving-oasis/screenshots/05-fox-beetles.png"><img src="img/screens/fox-beetles.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Water runs from an oasis pool past a fennec fox and green beetles carrying a flask."></a>
-        <a href="press/moving-oasis/screenshots/03-dawn-line.png"><img src="img/screens/dawn-line.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="The line of dawn sweeps across the map, lighting a huge stone head while goo creatures still glow in the dark."></a>
-        <a href="press/moving-oasis/screenshots/06-calm-birds.png"><img src="img/screens/calm-birds.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="By day a flock of birds has returned to the oasis pool beside a mushroom town."></a>
-        <a href="press/moving-oasis/screenshots/07-peak.png"><img src="img/screens/peak.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Goo creatures and glowing pods surround a mushroom town at night while the tank fights them off."></a>
+        <a href="img/screens/wash-goo.jpg"><img src="img/screens/wash-goo.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="By day the tank cuts a pale path through a sheet of black goo with a long stream of water."></a>
+        <a href="img/screens/green-oasis.jpg"><img src="img/screens/green-oasis.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="By day the tank waters a green oasis: a mushroom town by its pool, a palm, blue bushes and a spring under a rock, linked by a thin stream."></a>
+        <a href="img/screens/oasis-town.jpg"><img src="img/screens/oasis-town.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="A band of green runs from a mushroom town and its pool up to a spring under a rock, with blue bushes and the tank beside it."></a>
+        <a href="img/screens/town-ring.jpg"><img src="img/screens/town-ring.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="At night a ring of black goo closes around a mushroom town while glowing goo creatures swarm in from the dark."></a>
+        <a href="img/screens/night-swarm.jpg"><img src="img/screens/night-swarm.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Glowing purple goo creatures pour out of the night toward a mushroom town as the tank sprays them back."></a>
+        <a href="img/screens/headlights.jpg"><img src="img/screens/headlights.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="The tank's headlights cut through the night as it sprays water over a mushroom town."></a>
       </div>
     </section>
 
@@ -197,7 +207,7 @@ footer .wrap{padding-block:0}
     <section class="reel" aria-label="Under the Cap trailer">
       <div class="wrap">
         <div class="player">
-          <video class="game-trailer" muted loop playsinline controls preload="none" poster="press/under-the-cap/poster.jpg" aria-label="Under the Cap full-game gameplay trailer" src="press/under-the-cap/trailer.mp4"></video>
+          <video class="game-trailer" muted loop playsinline controls preload="none" poster="press/under-the-cap/screenshots-thumbs/01-classic-reveal.jpg" aria-label="Under the Cap full-game gameplay trailer" src="press/under-the-cap/trailer.mp4"></video>
         </div>
         <p class="cap">Under the Cap · full-game gameplay preview. <a href="press/under-the-cap/trailer.mp4" download>Download video</a></p>
       </div>
@@ -205,11 +215,10 @@ footer .wrap{padding-block:0}
     <section class="wrap" aria-label="Under the Cap screenshots">
       <h3 class="gallery-title">Under the Cap · Screenshots from the full game</h3>
       <div class="shots">
-        <a href="press/under-the-cap/screenshots/01-classic.jpg"><img src="press/under-the-cap/screenshots-thumbs/01-classic.jpg" width="960" height="540" alt="Dice revealed on the classic table" loading="lazy" decoding="async"></a>
-        <a href="press/under-the-cap/screenshots/02-fungalware.jpg"><img src="press/under-the-cap/screenshots-thumbs/02-fungalware.jpg" width="960" height="540" alt="Quick Play with two answer choices" loading="lazy" decoding="async"></a>
-        <a href="press/under-the-cap/screenshots/03-planet.jpg"><img src="press/under-the-cap/screenshots-thumbs/03-planet.jpg" width="960" height="540" alt="A tiny green planet seen from orbit" loading="lazy" decoding="async"></a>
-        <a href="press/under-the-cap/screenshots/04-bike.jpg"><img src="press/under-the-cap/screenshots-thumbs/04-bike.jpg" width="960" height="540" alt="Cycling on the planet surface" loading="lazy" decoding="async"></a>
-        <a href="press/under-the-cap/screenshots/05-four-dice.jpg"><img src="press/under-the-cap/screenshots-thumbs/05-four-dice.jpg" width="960" height="540" alt="Four dice and the answer choices" loading="lazy" decoding="async"></a>
+        <a href="press/under-the-cap/screenshots/01-classic-reveal.jpg"><img src="press/under-the-cap/screenshots-thumbs/01-classic-reveal.jpg" width="960" height="540" loading="lazy" decoding="async" alt="The classic table with two dice revealed."></a>
+        <a href="press/under-the-cap/screenshots/02-odd-even.jpg"><img src="press/under-the-cap/screenshots-thumbs/02-odd-even.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Odd · Even at a snowy Quick Play table."></a>
+        <a href="press/under-the-cap/screenshots/03-winter-orbit.jpg"><img src="press/under-the-cap/screenshots-thumbs/03-winter-orbit.jpg" width="960" height="540" loading="lazy" decoding="async" alt="The snowy mushroom planet from orbit."></a>
+        <a href="press/under-the-cap/screenshots/04-winter-surface.jpg"><img src="press/under-the-cap/screenshots-thumbs/04-winter-surface.jpg" width="960" height="540" loading="lazy" decoding="async" alt="A snowy trail and giant mushrooms on the planet’s surface."></a>
       </div>
     </section>
 
@@ -276,6 +285,47 @@ footer .wrap{padding-block:0}
     </footer>
   </main>
 </div>
+<script>
+// The current Moving Oasis reel uses the same cut and sources as the studio site.
+(function () {
+  var box = document.querySelector('.player[data-clips]');
+  var video = box.querySelector('video');
+  var dots = box.querySelector('.dots');
+  var clips = box.dataset.clips.split(' ');
+  var labels = ['Washing back goo', 'Green oasis', 'Watering a town', 'Goo swarm', 'Town defence', 'Night patrol'];
+  var size = matchMedia('(max-width: 700px)').matches ? '480' : '720';
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var current = 0;
+  clips.forEach(function (name, index) {
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('aria-label', labels[index]);
+    button.addEventListener('click', function () { show(index, true); });
+    dots.appendChild(button);
+  });
+  function show(index, play) {
+    current = (index + clips.length) % clips.length;
+    video.poster = 'video/' + clips[current] + '.jpg';
+    video.src = 'video/' + clips[current] + '-' + size + '.mp4';
+    Array.from(dots.children).forEach(function (button, index) {
+      button.setAttribute('aria-pressed', String(index === current));
+    });
+    if (play) video.play().catch(function () {});
+  }
+  box.querySelector('.prev').onclick = function () { show(current - 1, true); };
+  box.querySelector('.next').onclick = function () { show(current + 1, true); };
+  var x0 = null;
+  box.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, {passive: true});
+  box.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0;
+    x0 = null;
+    if (Math.abs(dx) > 40) show(current + (dx < 0 ? 1 : -1), true);
+  });
+  video.addEventListener('ended', function () { if (!still) show(current + 1, true); });
+  show(0, false);
+})();
+</script>
 <script>
 // Play only the visible trailer, respecting reduced motion and user pauses.
 (function () {
