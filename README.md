@@ -1,7 +1,7 @@
 # fungalware.com
 
-The Fungalware studio website: one static page (`index.html`, `img/`) with the
-Moving Oasis teaser. No build step.
+The Fungalware studio website: static pages with Moving Oasis, Under the Cap and downloadable press kits.
+No build step.
 
 To do before it goes live:
 
@@ -14,3 +14,22 @@ Oasis repository's `assets/title/ART.md`).
 
 `community/forum/<topic>/`: images linked from Steam forum posts
 (`[img]https://fungalware.com/community/forum/...[/img]`); the forum takes links, not uploads.
+
+## Studio games and press / December 2026
+
+- Homepage: Moving Oasis and Under the Cap, trailers, clickable gameplay galleries.
+- `press/`: individual factsheets, original screenshots, art, trailer downloads
+  and complete ZIPs. All assets are local; no video hosting dependency.
+- Under the Cap demo media is kept separate from full-game footage.
+- Existing newsletter remains Moving Oasis-specific; do not repurpose its
+  subscribers for a different game's campaign without the appropriate permission.
+
+**Before publishing this branch:** verify the public Steam landing pages for
+Moving Oasis (4529580), its demo (5557080), Under the Cap (5687430), and its
+demo (5687490). Confirm that the Moving Oasis demo is playable and that Under
+the Cap's demo status matches the copy; if only the base page is live, remove
+the unavailable demo link until release. Check the latest trailers with Magic
+and update release language before merge. Never publish a dated release claim
+without confirmation. The newer Moving Oasis trailer is draft 4 (Dec 5);
+Under the Cap uses the Nov 24 gameplay cut until an approved replacement exists.
+Update the corresponding ZIP whenever its factsheet/assets change.

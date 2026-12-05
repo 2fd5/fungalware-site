@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Fungalware</title>
-<meta name="description" content="Fungalware is a small games studio making strange, hopeful games about living things. Now making Moving Oasis. Wishlist it on Steam.">
-<meta property="og:title" content="Fungalware · Moving Oasis">
-<meta property="og:description" content="Drive a water tank across a world drowned in living goo, and grow it back to life. Wishlist it on Steam.">
+<meta name="description" content="Fungalware is an independent games studio making Moving Oasis and Under the Cap. Discover the games, play their demos and download press materials.">
+<meta property="og:title" content="Fungalware · Moving Oasis &amp; Under the Cap">
+<meta property="og:description" content="Two small worlds: restore a living oasis and play dice on a tiny mushroom planet.">
 <meta property="og:image" content="https://fungalware.com/img/moving-oasis-wide.jpg">
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
@@ -80,19 +80,26 @@ footer .wrap{padding-block:0}
 .coupon .sent h3{font:400 28px/1.1 var(--game);color:var(--teal);letter-spacing:0;text-transform:none;margin:0 0 6px}
 .coupon .sent p{margin:0}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-/* Gameplay reel: the owner's own play, muted and looping, a smaller file on phones. */
+/* Studio navigation and native trailer controls. Playback is muted until the viewer unmutes. */
+.site-nav{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding:14px clamp(16px,5vw,56px);border-bottom:2px solid var(--rule);background:var(--paper)}
+.site-nav a{font:400 13px/1.4 var(--brand);text-decoration:none;color:var(--teal)}
+.site-nav a:hover{text-decoration:underline}
+.site-nav .links{display:flex;gap:12px 22px;flex-wrap:wrap}
+.site-nav .mark{display:flex;gap:8px;align-items:center}
+.site-nav img{width:32px;height:32px;object-fit:contain}
+.kicker{font:400 13px/1.4 var(--brand);text-transform:uppercase;letter-spacing:.08em;color:var(--teal);margin-bottom:10px}
+.hero .release{font-size:15px;color:var(--ink);background:var(--paper);padding:5px 10px;border-radius:2px;width:max-content;max-width:100%;margin:0}
 .reel{background:var(--goo)}
-.reel .wrap{padding-block:40px}
-.player{position:relative;max-width:100%;aspect-ratio:16/9;border-radius:3px;overflow:hidden;box-shadow:6px 8px 0 rgba(0,0,0,.35);background:#000}
-.player video{display:block;width:100%;height:100%;object-fit:cover}
-.player .nav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:64px;border:0;border-radius:2px;background:rgba(36,29,51,.72);color:var(--cream);font:400 40px/1 var(--brand);cursor:pointer;opacity:0;transition:opacity .2s}
-.player .prev{left:10px}.player .next{right:10px}
-.player:hover .nav,.player .nav:focus-visible{opacity:1}
-@media (hover:none){.player .nav{opacity:.85;width:40px;height:52px;font-size:32px}}
-.player .dots{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:8px}
-.player .dots button{width:12px;height:12px;padding:0;border:2px solid var(--cream);border-radius:50%;background:transparent;cursor:pointer}
-.player .dots button[aria-selected=true]{background:var(--cream)}
-.reel .cap{margin:12px 0 0;font-size:14px;color:#c9bfe0;max-width:none}
+.reel .wrap{padding-block:32px}
+.player{max-width:100%;aspect-ratio:16/9;border-radius:3px;overflow:hidden;box-shadow:6px 8px 0 rgba(0,0,0,.35);background:#000}
+.player video{display:block;width:100%;height:100%;object-fit:contain}
+.reel .cap{margin:12px 0 0;font-size:14px;color:#e9e4f2;max-width:none}
+.reel .cap a{color:var(--cream)}
+.cap-section{border-top:4px solid var(--rule)}
+.cap-section .cta{margin:20px 0 0}.cap-section .wide{box-shadow:6px 8px 0 rgba(34,48,58,.18);margin:0}
+.cap-section .facts{margin-bottom:20px}
+.gallery-title{margin:0 0 16px}
+.shots a:hover img{outline:3px solid var(--teal)}
 /* Screenshots: fresh captures from the game, no HUD. */
 .shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .shots img{display:block;width:100%;height:auto;border-radius:3px}
@@ -111,28 +118,30 @@ footer .wrap{padding-block:0}
 <div class="frame">
   <aside class="band" aria-label="Fungalware"><span>FUNGALWARE</span></aside>
   <main>
-    <section class="hero" aria-label="Moving Oasis">
+    <nav class="site-nav" aria-label="Studio navigation">
+      <a class="mark" href="#moving-oasis"><img src="img/fungalware-logo.png" alt="">Fungalware</a>
+      <div class="links"><a href="#moving-oasis">Moving Oasis</a><a href="#under-the-cap">Under the Cap</a><a href="press/">Press kits</a><a href="#studio">About</a></div>
+    </nav>
+    <section id="moving-oasis" class="hero" aria-label="Moving Oasis">
       <img class="art" src="img/moving-oasis-key-art.jpg" alt="A chunky teal water tank sprays living black goo back from a desert oasis while a sparrow and a squirrel pull a fennec fox free; a rusty tanker and a toothed machine loom behind.">
       <div class="over">
         <img class="logo" src="img/moving-oasis-logo.png" alt="Moving Oasis">
         <p class="line">Drive a water tank across a world drowned in living goo, and grow it back to life.</p>
         <div class="cta">
-          <a class="pill" href="https://store.steampowered.com/app/4529580/Moving_Oasis/">Wishlist on Steam</a>
+          <a class="pill" href="https://store.steampowered.com/app/4529580/Moving_Oasis/">Play the free demo</a>
           <a class="pill ghost" href="#game">About the game</a>
-          <a class="pill ghost" href="#news">Get news</a>
+          <a class="pill ghost" href="press/moving-oasis/">Press kit</a>
         </div>
+        <p class="release">Free demo · Full game planned for 2027</p>
       </div>
     </section>
 
-    <section class="reel" aria-label="Gameplay">
+    <section class="reel" aria-label="Moving Oasis trailer">
       <div class="wrap">
-        <div class="player" data-clips="night green battle dawn">
-          <video autoplay muted playsinline preload="auto" poster="video/night.jpg" aria-label="Moving Oasis gameplay, development footage"></video>
-          <button class="nav prev" type="button" aria-label="Previous clip">&#8249;</button>
-          <button class="nav next" type="button" aria-label="Next clip">&#8250;</button>
-          <div class="dots" role="tablist" aria-label="Clips"></div>
+        <div class="player">
+          <video class="game-trailer" muted loop playsinline controls preload="metadata" poster="press/moving-oasis/poster.jpg" aria-label="Moving Oasis gameplay trailer" src="press/moving-oasis/trailer.mp4"></video>
         </div>
-        <p class="cap">Gameplay from the current build, November 2026. Work in progress.</p>
+        <p class="cap">Moving Oasis gameplay trailer · December 2026. <a href="press/moving-oasis/trailer.mp4" download>Download video</a></p>
       </div>
     </section>
 
@@ -147,20 +156,60 @@ footer .wrap{padding-block:0}
           <div><h3>Save the critters</h3><p>Small animals get caught where the goo spreads. Wash them free.</p></div>
         </div>
         <ul class="facts">
-          <li>Single player</li><li>PC and Steam Deck</li><li>Mouse, keyboard or controller</li><li>English and Polish</li>
+          <li>Single player</li><li>PC and Steam Deck</li><li>Mouse, keyboard or controller</li><li>Full game planned for 2027</li>
         </ul>
       </div>
       <img class="tall" src="img/moving-oasis-tall.jpg" alt="Moving Oasis key art: the teal tank up close, its headlights like friendly eyes, spraying goo back beside mushroom towers and a rusty ship.">
     </section>
 
-    <section class="wrap" aria-label="Screenshots">
+    <section class="wrap" aria-label="Moving Oasis screenshots">
+      <h3 class="gallery-title">Moving Oasis · Screenshots</h3>
       <div class="shots">
-        <img src="img/screens/night-hit.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="At night the tank sprays a long arc of water into glowing red goo creatures around a mushroom town.">
-        <img src="img/screens/city-wakes.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="The tank waters a mushroom town in the sand as green rings spread out from it.">
-        <img src="img/screens/fox-beetles.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Water runs from an oasis pool past a fennec fox and green beetles carrying a flask.">
-        <img src="img/screens/dawn-line.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="The line of dawn sweeps across the map, lighting a huge stone head while goo creatures still glow in the dark.">
-        <img src="img/screens/calm-birds.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="By day a flock of birds has returned to the oasis pool beside a mushroom town.">
-        <img src="img/screens/peak.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Goo creatures and glowing pods surround a mushroom town at night while the tank fights them off.">
+        <a href="press/moving-oasis/screenshots/04-night-hit.png"><img src="img/screens/night-hit.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="At night the tank sprays a long arc of water into glowing red goo creatures around a mushroom town."></a>
+        <a href="press/moving-oasis/screenshots/02-city-wakes.png"><img src="img/screens/city-wakes.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="The tank waters a mushroom town in the sand as green rings spread out from it."></a>
+        <a href="press/moving-oasis/screenshots/05-fox-beetles.png"><img src="img/screens/fox-beetles.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Water runs from an oasis pool past a fennec fox and green beetles carrying a flask."></a>
+        <a href="press/moving-oasis/screenshots/03-dawn-line.png"><img src="img/screens/dawn-line.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="The line of dawn sweeps across the map, lighting a huge stone head while goo creatures still glow in the dark."></a>
+        <a href="press/moving-oasis/screenshots/06-calm-birds.png"><img src="img/screens/calm-birds.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="By day a flock of birds has returned to the oasis pool beside a mushroom town."></a>
+        <a href="press/moving-oasis/screenshots/07-peak.png"><img src="img/screens/peak.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Goo creatures and glowing pods surround a mushroom town at night while the tank fights them off."></a>
+      </div>
+    </section>
+
+    <section id="under-the-cap" class="cap-section">
+      <div class="wrap game">
+        <div>
+          <p class="kicker">A little world of dice</p>
+          <h2>Under the Cap</h2>
+          <p>Roll the dice, peek under the cap, and pick the total from memory. Find your rhythm at the classic table, or make split-second left-or-right choices in quick-fire dice games.</p>
+          <p>Between rounds, wander around a tiny mushroom planet, ride a bike and discover little surprises.</p>
+          <div class="cta"><a class="pill" href="https://store.steampowered.com/app/5687430/">Steam page</a><a class="pill ghost" href="press/under-the-cap/">Press kit</a></div>
+
+          <div class="features">
+            <div><h3>Classic table</h3><p>Start with two dice and work up to six in the full game.</p></div>
+            <div><h3>Quick Play</h3><p>Different rules, two choices. Spot odd or even totals, compare dice and discover more tables.</p></div>
+            <div><h3>A cozy little planet</h3><p>Explore at your own pace, collect spores and discover new dice sets.</p></div>
+          </div>
+          <ul class="facts"><li>Single player</li><li>Windows and Linux</li><li>Keyboard, mouse and controller</li><li>Two-button Quick Play mode</li></ul>
+          <p style="font-size:14px;margin-top:14px">The free demo features the classic table and Odd · Even with two dice. The full game adds more dice, tables and the tiny planet.</p>
+        </div>
+        <img class="wide" src="press/under-the-cap/art/vertical.jpg" alt="Under the Cap title above a tiny green planet with a mushroom cottage." loading="lazy" decoding="async">
+      </div>
+    </section>
+    <section class="reel" aria-label="Under the Cap trailer">
+      <div class="wrap">
+        <div class="player">
+          <video class="game-trailer" muted loop playsinline controls preload="none" poster="press/under-the-cap/poster.jpg" aria-label="Under the Cap full-game gameplay trailer" src="press/under-the-cap/trailer.mp4"></video>
+        </div>
+        <p class="cap">Under the Cap · full-game gameplay preview. <a href="press/under-the-cap/trailer.mp4" download>Download video</a></p>
+      </div>
+    </section>
+    <section class="wrap" aria-label="Under the Cap screenshots">
+      <h3 class="gallery-title">Under the Cap · Screenshots from the full game</h3>
+      <div class="shots">
+        <a href="press/under-the-cap/screenshots/01-classic.jpg"><img src="press/under-the-cap/screenshots-thumbs/01-classic.jpg" width="960" height="540" alt="Dice revealed on the classic table" loading="lazy" decoding="async"></a>
+        <a href="press/under-the-cap/screenshots/02-fungalware.jpg"><img src="press/under-the-cap/screenshots-thumbs/02-fungalware.jpg" width="960" height="540" alt="Quick Play with two answer choices" loading="lazy" decoding="async"></a>
+        <a href="press/under-the-cap/screenshots/03-planet.jpg"><img src="press/under-the-cap/screenshots-thumbs/03-planet.jpg" width="960" height="540" alt="A tiny green planet seen from orbit" loading="lazy" decoding="async"></a>
+        <a href="press/under-the-cap/screenshots/04-bike.jpg"><img src="press/under-the-cap/screenshots-thumbs/04-bike.jpg" width="960" height="540" alt="Cycling on the planet surface" loading="lazy" decoding="async"></a>
+        <a href="press/under-the-cap/screenshots/05-four-dice.jpg"><img src="press/under-the-cap/screenshots-thumbs/05-four-dice.jpg" width="960" height="540" alt="Four dice and the answer choices" loading="lazy" decoding="async"></a>
       </div>
     </section>
 
@@ -198,13 +247,13 @@ footer .wrap{padding-block:0}
       </div>
     </section>
 
-    <section class="studio">
+    <section id="studio" class="studio">
       <div class="wrap">
         <h2>Fungalware</h2>
         <div class="cols">
           <div>
             <p>Fungalware is a one-person games studio making strange, hopeful games about living things: mould, moss, mycelium and the creatures that live in between.</p>
-            <p>Moving Oasis is our first game. It is made in C with SDL2, with a lot of help from AI tools for code and art, all directed by hand.</p>
+            <p>Our games are Moving Oasis and Under the Cap. They are made in C with SDL2, with help from AI tools for code and art, all directed by hand.</p>
           </div>
           <div>
             <h3>Contact</h3>
@@ -212,7 +261,7 @@ footer .wrap{padding-block:0}
             <h3>Follow</h3>
             <p><a href="https://store.steampowered.com/app/4529580/Moving_Oasis/">Steam</a> · <a href="https://x.com/fungalware">X</a> · <a href="https://www.youtube.com/@fungalware">YouTube</a></p>
             <h3>Press</h3>
-            <p>A press kit with screenshots and a trailer is on its way.</p>
+            <p><a href="press/moving-oasis/">Moving Oasis press kit</a> · <a href="press/under-the-cap/">Under the Cap press kit</a></p>
           </div>
         </div>
       </div>
@@ -221,42 +270,35 @@ footer .wrap{padding-block:0}
     <footer>
       <div class="wrap imprint">
         <div class="footer-brand"><img src="img/fungalware-logo.png" width="56" height="56" alt="" loading="lazy" decoding="async"><span>FUNGALWARE</span></div>
-        <p>© 2026 Fungalware. Moving Oasis is in development; features may change. <a href="https://store.steampowered.com/app/4529580/Moving_Oasis/">Steam</a> · <a href="https://x.com/fungalware">X</a> · <a href="https://www.youtube.com/@fungalware">YouTube</a> · <a href="privacy/">Privacy</a></p>
+        <p>© 2026 Fungalware. Games in development; features may change. <a href="https://store.steampowered.com/app/4529580/Moving_Oasis/">Steam</a> · <a href="https://x.com/fungalware">X</a> · <a href="https://www.youtube.com/@fungalware">YouTube</a> · <a href="privacy/">Privacy</a></p>
         <p>Fungalware is the trade name of Maciej Piątek, a sole trader registered in CEIDG (Poland). ul. mjr. Henryka Sucharskiego 29, 52-205 Wrocław, Poland. NIP 6912309925, REGON 545915281. Contact: <a href="mailto:hello@fungalware.com">hello@fungalware.com</a>.</p>
       </div>
     </footer>
   </main>
 </div>
 <script>
-// Gameplay clips: play one after another and loop; arrows, dots and a swipe switch clips.
-// Phones get the 480p files. Reduced motion: no autoplay, the viewer starts it.
+// Play only the visible trailer, respecting reduced motion and user pauses.
 (function () {
-  var box = document.querySelector('.player'); if (!box) return;
-  var v = box.querySelector('video'), dots = box.querySelector('.dots');
-  var clips = box.dataset.clips.split(' '), i = 0;
-  var size = matchMedia('(max-width: 700px)').matches ? '480' : '720';
-  var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  clips.forEach(function (c, k) {
-    var b = document.createElement('button'); b.type = 'button'; b.setAttribute('role', 'tab');
-    b.setAttribute('aria-label', 'Clip ' + (k + 1)); b.onclick = function () { show(k, true); }; dots.appendChild(b);
-  });
-  function show(k, play) {
-    i = (k + clips.length) % clips.length;
-    v.poster = 'video/' + clips[i] + '.jpg'; v.src = 'video/' + clips[i] + '-' + size + '.mp4';
-    [].forEach.call(dots.children, function (b, n) { b.setAttribute('aria-selected', n === i); });
-    if (play || !still) { var p = v.play(); if (p) p.catch(function () {}); }
-  }
-  v.addEventListener('ended', function () { show(i + 1); });
-  box.querySelector('.prev').onclick = function () { show(i - 1, true); };
-  box.querySelector('.next').onclick = function () { show(i + 1, true); };
-  var x0 = null;
-  box.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, {passive: true});
-  box.addEventListener('touchend', function (e) {
-    if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null;
-    if (Math.abs(dx) > 40) show(i + (dx < 0 ? 1 : -1), true);
-  });
-  if (still) { v.removeAttribute('autoplay'); v.controls = true; }
-  show(0);
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      var video = entry.target;
+      if (entry.isIntersecting) {
+        if (!video.dataset.started) {
+          video.dataset.started = 'yes';
+          var promise = video.play();
+          if (promise) promise.catch(function () {});
+        } else if (video.dataset.resume === 'yes') {
+          video.play().catch(function () {});
+        }
+        video.dataset.resume = 'no';
+      } else {
+        video.dataset.resume = video.paused ? 'no' : 'yes';
+        if (!video.paused) video.pause();
+      }
+    });
+  }, {threshold: 0.35});
+  document.querySelectorAll('.game-trailer').forEach(function (video) { observer.observe(video); });
 })();
 </script>
 <script>
