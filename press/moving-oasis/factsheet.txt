@@ -11,10 +11,10 @@ FEATURES
 
 FACTS
 Developer / Publisher: Fungalware (Maciej Piątek), Poland
-Status: Free demo; full game planned for 2027.
+Status: Free demo coming soon. Full game planned for 2027.
 Platforms: Windows and Linux / SteamOS (Steam)
 Steam: https://store.steampowered.com/app/4529580/
-Demo: https://store.steampowered.com/app/5557080/
+Demo page (Coming Soon): https://store.steampowered.com/app/5557080/
 Website: https://fungalware.com/
 Press: https://fungalware.com/press/moving-oasis/
 Contact: hello@fungalware.com
