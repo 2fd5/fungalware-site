@@ -1,0 +1,43 @@
+.language-switcher {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  font-size: 13px;
+}
+
+.language-switcher a {
+  padding: 5px 8px;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.language-switcher a:hover {
+  text-decoration: underline;
+}
+
+.language-switcher a[aria-current="page"] {
+  border-color: var(--teal);
+  font-weight: 700;
+}
+
+.language-switcher a[lang="zh-CN"], :root:lang(zh-CN) {
+  --cjk: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+.language-switcher a[lang="zh-CN"] {
+  font-family: var(--cjk);
+}
+
+:root:lang(zh-CN) {
+  --body: var(--cjk);
+  --brand: var(--cjk);
+  --game: var(--cjk);
+}
+
+:root:lang(zh-CN) h1, :root:lang(zh-CN) h2 {
+  font-weight: 700;
+  line-height: 1.25;
+}

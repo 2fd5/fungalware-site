@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fungalware</title>
+<meta name="description" content="Fungalware to niezależne studio tworzące Moving Oasis i Pod Kapeluszem. Poznaj gry, dodaj je do listy życzeń Steam i pobierz materiały prasowe.">
+<meta property="og:title" content="Fungalware · Moving Oasis i Pod Kapeluszem">
+<meta property="og:description" content="Dwa małe światy. Przywróć życie oazie i zagraj w kości na maleńkiej grzybowej planecie.">
+<meta property="og:image" content="https://fungalware.com/img/moving-oasis-wide.jpg">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<style>
+/* Layout: a grey cartridge band down the left edge (the box art's FUNGALWARE
+   band) beside one long page: the game's key art first, then the studio. */
+:root{
+  --paper:#f3ecdc; --ink:#22303a; --ink-soft:#4f5b62; --band:#8d918c; --band-ink:#eceae4;
+  --teal:#0d3a4a; --cream:#fff6c2; --goo:#241d33; --rule:#d9cfba;
+  --brand:"Archivo Black","Arial Black",Impact,sans-serif;
+  --game:"Luckiest Guy","Arial Black",Impact,sans-serif;
+  --body:"Archivo","Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font:17px/1.6 var(--body)}
+a{color:var(--teal)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.frame{display:grid;grid-template-columns:72px minmax(0,1fr);min-height:100vh}
+.band{background:var(--band);position:sticky;top:0;height:100vh;display:flex;align-items:center;justify-content:center;box-shadow:inset -3px 0 0 rgba(0,0,0,.12)}
+.band span{writing-mode:vertical-rl;transform:rotate(180deg);font:400 44px/1 var(--brand);letter-spacing:.06em;color:var(--band-ink);text-shadow:0 2px 0 rgba(0,0,0,.18)}
+main{min-width:0}
+.hero{position:relative;overflow:hidden;background:#6fb7e6}
+.hero img.art{display:block;width:100%;height:min(78vh,760px);object-fit:cover;object-position:62% 50%}
+.hero .over{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-start;gap:14px;padding:clamp(20px,5vw,64px)}
+.hero .logo{width:min(560px,78%);filter:drop-shadow(4px 7px 0 rgba(8,24,30,.35))}
+.hero .line{max-width:30ch;margin:0;font:600 clamp(17px,2.2vw,22px)/1.35 var(--body);color:var(--ink);background:var(--paper);padding:8px 14px;border-radius:2px;box-shadow:3px 4px 0 rgba(0,0,0,.18);transform:rotate(-.6deg)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.pill{display:inline-block;font:400 15px/1 var(--brand);letter-spacing:.04em;text-transform:uppercase;padding:12px 16px;border-radius:2px;background:var(--teal);color:var(--cream);text-decoration:none}
+.pill.ghost{background:rgba(243,236,220,.92);color:var(--teal)}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:clamp(16px,5vw,56px);padding-block:56px}
+h2{font:400 clamp(30px,4vw,44px)/1.05 var(--game);color:var(--teal);margin:0 0 18px;text-wrap:balance}
+h3{font:400 15px/1.2 var(--brand);letter-spacing:.06em;text-transform:uppercase;margin:0 0 6px;color:var(--ink)}
+p{margin:0 0 14px;max-width:62ch}
+.game{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;align-items:start}
+.features{display:grid;gap:22px;margin-top:26px}
+.features div{border-top:2px solid var(--rule);padding-top:12px}
+.tall{width:100%;border-radius:3px;box-shadow:6px 8px 0 rgba(34,48,58,.18);transform:rotate(1deg)}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 0;padding:0;list-style:none;font-size:14px;color:var(--ink-soft)}
+.facts li::before{content:"● ";color:#7aa33a}
+.wide{display:block;width:100%;border-radius:3px;margin:8px 0 0}
+.studio{background:var(--goo);color:#e9e4f2}
+.studio h2{color:var(--cream)}
+.studio a{color:var(--cream)}
+.studio .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.studio h3{color:#c9bfe0}
+footer{font-size:13px;color:var(--ink-soft);padding-block:28px}
+footer .wrap{padding-block:0}
+.footer-brand{display:flex;align-items:center;gap:12px;margin-bottom:16px;color:var(--teal);font:400 18px/1 var(--brand);letter-spacing:.04em}
+.footer-brand img{display:block;width:56px;height:56px;object-fit:contain;flex:none}
+.imprint{border-top:1px solid var(--rule);padding-top:14px}
+/* Newsletter: MailerLite's form markup and script (they validate and submit
+   it), dressed as a torn-off coupon from the page's newsprint. */
+.news{background:var(--teal);color:var(--cream)}
+.news .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.news h2{color:var(--cream)}
+.news .lede{color:#d8e6df}
+.coupon{background:var(--paper);color:var(--ink);padding:24px;border:2px dashed #b9ab8c;border-radius:2px;box-shadow:6px 8px 0 rgba(0,0,0,.25);transform:rotate(-.5deg)}
+.coupon form{display:grid;gap:14px;margin:0}
+.coupon .row{display:flex;flex-wrap:wrap;gap:10px}
+.coupon .ml-field-group{flex:1 1 220px;min-width:0}
+.coupon input[type=email]{width:100%;font:16px/1.2 var(--body);padding:13px 14px;border:2px solid var(--ink);border-radius:2px;background:#fffaf0;color:var(--ink)}
+.coupon .check{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.45;cursor:pointer}
+.coupon .check input{width:20px;height:20px;margin:2px 0 0;flex:none;accent-color:var(--teal)}
+.coupon .check p,.coupon .fine{margin:0}
+.coupon .fine{font-size:13px;color:var(--ink-soft)}
+.coupon button.primary{font:400 15px/1 var(--brand);letter-spacing:.04em;text-transform:uppercase;padding:14px 18px;border:0;border-radius:2px;background:var(--teal);color:var(--cream);cursor:pointer}
+.coupon button.primary:hover{background:#155069}
+.coupon .ml-error input[type=email]{border-color:#b3261e}
+.coupon .ml-error .check{color:#b3261e}
+.coupon .sent h3{font:400 28px/1.1 var(--game);color:var(--teal);letter-spacing:0;text-transform:none;margin:0 0 6px}
+.coupon .sent p{margin:0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* Studio navigation and native trailer controls. Playback is muted until the viewer unmutes. */
+.site-nav{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding:14px clamp(16px,5vw,56px);border-bottom:2px solid var(--rule);background:var(--paper)}
+.site-nav a{font:400 13px/1.4 var(--brand);text-decoration:none;color:var(--teal)}
+.site-nav a:hover{text-decoration:underline}
+.site-nav .links{display:flex;gap:12px 22px;flex-wrap:wrap}
+.site-nav .mark{display:flex;gap:8px;align-items:center}
+.site-nav img{width:32px;height:32px;object-fit:contain}
+.kicker{font:400 13px/1.4 var(--brand);text-transform:uppercase;letter-spacing:.08em;color:var(--teal);margin-bottom:10px}
+.hero .release{font-size:15px;color:var(--ink);background:var(--paper);padding:5px 10px;border-radius:2px;width:max-content;max-width:100%;margin:0}
+.reel{background:var(--goo)}
+.reel .wrap{padding-block:32px}
+.player{position:relative;max-width:100%;aspect-ratio:16/9;border-radius:3px;overflow:hidden;box-shadow:6px 8px 0 rgba(0,0,0,.35);background:#000}
+.player video{display:block;width:100%;height:100%;object-fit:contain}
+.reel .cap{margin:12px 0 0;font-size:14px;color:#e9e4f2;max-width:none}
+.reel .cap a{color:var(--cream)}
+.cap-section{border-top:4px solid var(--rule)}
+.cap-section .cta{margin:20px 0 0}.cap-section .wide{box-shadow:6px 8px 0 rgba(34,48,58,.18);margin:0}
+.cap-section .facts{margin-bottom:20px}
+.gallery-title{margin:0 0 16px}
+.shots a:hover img{outline:3px solid var(--teal)}
+.player .nav{position:absolute;z-index:1;top:50%;transform:translateY(-50%);width:48px;height:64px;border:0;border-radius:2px;background:rgba(36,29,51,.72);color:var(--cream);font:400 40px/1 var(--brand);cursor:pointer;opacity:0;transition:opacity .2s}
+.player .prev{left:10px}.player .next{right:10px}
+.player:hover .nav,.player .nav:focus-visible{opacity:1}
+@media (hover:none){.player .nav{opacity:.85;width:40px;height:52px;font-size:32px}}
+.player .dots{position:absolute;left:0;right:0;top:10px;display:flex;justify-content:center;gap:8px}
+.player .dots button{width:12px;height:12px;padding:0;border:2px solid var(--cream);border-radius:50%;background:transparent;cursor:pointer}
+.player .dots button[aria-pressed=true]{background:var(--cream)}
+.reel .cap{margin:12px 0 0;font-size:14px;color:#c9bfe0;max-width:none}
+/* Screenshots: fresh captures from the game, no HUD. */
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.shots img{display:block;width:100%;height:auto;border-radius:3px}
+@media (max-width:820px){
+  .frame{grid-template-columns:1fr}
+  .band{position:static;height:auto;padding:10px 16px;justify-content:flex-start}
+  .band span{writing-mode:horizontal-tb;transform:none;font-size:26px}
+  .game,.studio .cols,.news .wrap{grid-template-columns:1fr}
+  .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero img.art{height:62vh}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<!-- language-head --><link rel="canonical" href="https://fungalware.com/pl/">
+<link rel="alternate" hreflang="en" href="https://fungalware.com/">
+<link rel="alternate" hreflang="zh-CN" href="https://fungalware.com/zh-cn/">
+<link rel="alternate" hreflang="pl" href="https://fungalware.com/pl/">
+<link rel="alternate" hreflang="x-default" href="https://fungalware.com/">
+<link rel="stylesheet" href="/i18n/language.css">
+<script src="/i18n/language.js" defer></script><!-- /language-head -->
+</head>
+<body>
+<div class="frame">
+  <aside class="band" aria-label="Fungalware"><span>FUNGALWARE</span></aside>
+  <main>
+    <nav class="site-nav" aria-label="Nawigacja po stronie studia">
+      <a class="mark" href="#moving-oasis"><img src="/img/fungalware-logo.png" alt="">Fungalware</a>
+      <div class="links"><a href="#moving-oasis">Moving Oasis</a><a href="#under-the-cap">Pod Kapeluszem</a><a href="/pl/press/">Materiały prasowe</a><a href="#studio">O studiu</a></div>
+    <!-- language-nav --><div class="language-switcher" role="group" aria-label="Język strony"><a href="/?lang=en" hreflang="en" lang="en">English</a><a href="/zh-cn/" hreflang="zh-CN" lang="zh-CN">简体中文</a><a href="/pl/" hreflang="pl" lang="pl" aria-current="page">Polski</a></div><!-- /language-nav -->
+</nav>
+    <section id="moving-oasis" class="hero" aria-label="Moving Oasis">
+      <img class="art" src="/img/moving-oasis-key-art.jpg" alt="Masywny turkusowy pojazd wodny odpiera czarną maź przy oazie. Wróbel i wiewiórka wyciągają fenka, a w tle widać zardzewiały tankowiec i zębatą maszynę.">
+      <div class="over">
+        <img class="logo" src="/img/moving-oasis-logo.png" alt="Moving Oasis">
+        <p class="line">Poprowadź gąsienicowy pojazd wodny i odeprzyj roje żywej czarnej mazi.</p>
+        <div class="cta">
+          <a class="pill" href="https://store.steampowered.com/app/4529580/Moving_Oasis/?l=polish">Dodaj do listy życzeń na Steam</a>
+          <a class="pill ghost" href="#game">O grze</a>
+          <a class="pill ghost" href="/pl/press/moving-oasis/">Materiały prasowe</a>
+        </div>
+        <p class="release">Darmowe demo wkrótce · Pełna wersja planowana na 2027 rok</p>
+      </div>
+    </section>
+
+    <section class="reel" aria-label="Fragmenty rozgrywki Moving Oasis">
+      <div class="wrap">
+        <div class="player" data-clips="wash oasis water swarm defend night" data-clip-labels="Spłukiwanie mazi|Zielona oaza|Podlewanie osady|Rój mazi|Obrona osady|Nocny patrol">
+          <video class="game-trailer" muted playsinline controls preload="metadata" poster="/video/wash.jpg" aria-label="Moving Oasis, rozgrywka z wersji w trakcie produkcji"></video>
+          <button class="nav prev" type="button" aria-label="Poprzedni klip">‹</button>
+          <button class="nav next" type="button" aria-label="Następny klip">›</button>
+          <div class="dots" role="group" aria-label="Klipy"></div>
+        </div>
+        <p class="cap">Rozgrywka z wersji z grudnia 2026 r. Gra jest w trakcie produkcji. <a href="/pl/press/moving-oasis/#trailer">Obejrzyj pełny zwiastun</a>.</p>
+      </div>
+    </section>
+
+    <section id="game" class="wrap game">
+      <div>
+        <h2>Moving Oasis</h2>
+        <p>Wydmy połknęły rdzewiejący tankowiec. Z jego kadłuba wypływa żywa czarna maź i rozlewa się po okolicy. Jedziesz gąsienicowym pojazdem z dużą mosiężną dyszą. Strumień wody odpycha maź.</p>
+        <p>Ziemia pod mazią wciąż żyje.</p>
+        <p>Maź porusza się sama. Zbiera się w roje, poluje i nocą atakuje osady. Walki są zaciekłe. Spokojniejsze dni dają Ci czas na przygotowania.</p>
+        <p>Mokra ziemia się zieleni, a roślinność stopniowo wypiera maź na krawędziach. Wybieraj, gdzie podlewasz.</p>
+        <p>W suchych zagłębieniach śpią grzybowe osady. Obudź je, połącz grzybnią i wznieś wieże, które obronią je, gdy wróci maź.</p>
+        <p>Wśród wydm wciąż żyją małe zwierzęta.</p>
+        <ul class="facts">
+          <li>Gra jednoosobowa</li><li>PC i Steam Deck</li><li>Mysz, klawiatura lub kontroler</li><li>Angielski i polski</li>
+        </ul>
+      </div>
+      <img class="tall" src="/img/moving-oasis-tall.jpg" alt="Grafika promocyjna Moving Oasis. Turkusowy pojazd z reflektorami jak przyjazne oczy odpycha maź obok grzybowych wież i zardzewiałego statku.">
+    </section>
+
+    <section class="wrap" aria-label="Zrzuty ekranu z Moving Oasis">
+      <h3 class="gallery-title">Moving Oasis · Zrzuty ekranu</h3>
+      <div class="shots">
+        <a href="/img/screens/wash-goo.jpg"><img src="/img/screens/wash-goo.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Za dnia pojazd wycina długim strumieniem wody jasną ścieżkę w czarnej mazi."></a>
+        <a href="/img/screens/green-oasis.jpg"><img src="/img/screens/green-oasis.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Za dnia pojazd podlewa zieloną oazę. Cienki strumień łączy grzybową osadę i staw, palmę, niebieskie krzewy i źródło pod skałą."></a>
+        <a href="/img/screens/oasis-town.jpg"><img src="/img/screens/oasis-town.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Pas zieleni prowadzi od osady i stawu do źródła pod skałą. Obok są niebieskie krzewy i pojazd wodny."></a>
+        <a href="/img/screens/town-ring.jpg"><img src="/img/screens/town-ring.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Nocą pierścień czarnej mazi zaciska się wokół grzybowej osady, a z ciemności nadciągają świecące stworzenia."></a>
+        <a href="/img/screens/night-swarm.jpg"><img src="/img/screens/night-swarm.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Z nocy wyłaniają się fioletowe stworzenia z mazi. Pojazd odpycha je strumieniem wody, zanim dotrą do osady."></a>
+        <a href="/img/screens/headlights.jpg"><img src="/img/screens/headlights.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Reflektory pojazdu przecinają noc, gdy zrasza on grzybową osadę."></a>
+      </div>
+    </section>
+
+    <section id="under-the-cap" class="cap-section">
+      <div class="wrap game">
+        <div>
+          <p class="kicker">Mały świat kości</p>
+          <h2>Pod Kapeluszem</h2>
+          <p>Rzuć kośćmi, zajrzyj pod kapelusz i wybierz sumę z pamięci. Złap rytm przy klasycznym stole albo błyskawicznie decyduj w lewo lub w prawo w szybkich grach w kości.</p>
+          <p>Między rundami pospaceruj po maleńkiej grzybowej planecie, przejedź się rowerem i odkryj drobne niespodzianki.</p>
+          <div class="cta"><a class="pill" href="https://store.steampowered.com/app/5687430/Under_The_Cap/?l=polish">Dodaj do listy życzeń na Steam</a><a class="pill ghost" href="/pl/press/under-the-cap/">Materiały prasowe</a></div>
+
+          <div class="features">
+            <div><h3>Klasyczny stół</h3><p>Zacznij od dwóch kości i dojdź do sześciu w pełnej wersji.</p></div>
+            <div><h3>Szybka gra</h3><p>Różne zasady, dwie odpowiedzi. Rozpoznawaj sumy parzyste i nieparzyste, porównuj kości i odkrywaj kolejne stoły.</p></div>
+            <div><h3>Przytulna mała planeta</h3><p>Odkrywaj planetę we własnym tempie, zbieraj zarodniki i poznawaj nowe zestawy kości.</p></div>
+          </div>
+          <ul class="facts"><li>Gra jednoosobowa</li><li>Windows i Linux</li><li>Klawiatura, mysz i kontroler</li><li>Szybka gra z obsługą dwoma przyciskami</li></ul>
+          <p style="font-size:14px;margin-top:14px">Pełna gra i darmowe demo ukażą się 11 stycznia 2027 r. W demie zagrasz dwiema kośćmi przy klasycznym stole i w trybie Parzyste · Nieparzyste. Pełna gra oferuje więcej kości, stołów i małą planetę do odkrycia.</p>
+        </div>
+        <img class="wide" src="/press/under-the-cap/art/under-the-cap-cover-retouched.jpg" alt="Tytuł gry Pod Kapeluszem nad małą zieloną planetą z grzybową chatką." loading="lazy" decoding="async">
+      </div>
+    </section>
+    <section class="reel" aria-label="Zwiastun gry Pod Kapeluszem">
+      <div class="wrap">
+        <div class="player">
+          <video class="game-trailer" muted loop playsinline controls preload="none" poster="/press/under-the-cap/screenshots-thumbs/01-classic-reveal.jpg" aria-label="Zwiastun rozgrywki z pełnej wersji Pod Kapeluszem" src="/press/under-the-cap/trailer.mp4?v=20261211-final"></video>
+        </div>
+        <p class="cap">Pod Kapeluszem · Zwiastun rozgrywki z pełnej wersji. <a href="/press/under-the-cap/trailer.mp4?v=20261211-final" download>Pobierz film</a> · <a href="https://youtu.be/tk9BPzuD2-Q">Obejrzyj na YouTube</a></p>
+      </div>
+    </section>
+    <section class="wrap" aria-label="Zrzuty ekranu z gry Pod Kapeluszem">
+      <h3 class="gallery-title">Pod Kapeluszem · Zrzuty ekranu z pełnej wersji</h3>
+      <div class="shots">
+        <a href="/press/under-the-cap/screenshots/01-classic-reveal.jpg"><img src="/press/under-the-cap/screenshots-thumbs/01-classic-reveal.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Dwie odsłonięte kości na klasycznym stole."></a>
+        <a href="/press/under-the-cap/screenshots/02-odd-even.jpg"><img src="/press/under-the-cap/screenshots-thumbs/02-odd-even.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Tryb Parzyste · Nieparzyste przy zaśnieżonym stole Szybkiej gry."></a>
+        <a href="/press/under-the-cap/screenshots/03-planet-orbit.jpg"><img src="/press/under-the-cap/screenshots-thumbs/03-planet-orbit.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Zielona grzybowa planeta widziana z orbity."></a>
+        <a href="/press/under-the-cap/screenshots/04-cottage-exterior.jpg"><img src="/press/under-the-cap/screenshots-thumbs/04-cottage-exterior.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Chatka z czerwonym kapeluszem i rower na powierzchni planety."></a>
+      </div>
+    </section>
+
+    <section id="news" class="news">
+      <div class="wrap">
+        <div>
+          <h2>Wieści z oazy</h2>
+          <p class="lede">Krótki e-mail, gdy będzie w co zagrać. Damy znać o demie, testach i premierze na Steam. Kilka razy w roku, bez spamu.</p>
+        </div>
+        <div id="mlb2-46906155" class="coupon ml-form-embedContainer ml-subscribe-form ml-subscribe-form-46906155">
+          <div class="ml-form-embedBody row-form">
+            <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2696702/forms/200784628457408299/subscribe" data-code="" method="post" target="_blank">
+              <div class="row">
+                <div class="ml-form-fieldRow ml-field-group ml-field-email ml-validate-email ml-validate-required">
+                  <input aria-label="Twój adres e-mail" aria-required="true" type="email" class="form-control" name="fields[email]" placeholder="Twój adres e-mail" autocomplete="email">
+                </div>
+                <div class="ml-form-embedSubmit">
+                  <button type="submit" class="primary">Zapisz mnie</button>
+                  <button disabled="disabled" style="display:none" type="button" class="loading primary"><span>Wysyłanie…</span></button>
+                </div>
+              </div>
+              <div class="ml-form-checkboxRow ml-validate-required">
+                <label class="check"><input type="checkbox"><p>Zgadzam się na otrzymywanie wiadomości o Moving Oasis od Fungalware. Mogę wypisać się w dowolnym momencie.</p></label>
+              </div>
+              <p class="fine">Wyślemy Ci link do potwierdzenia zapisu. Szczegóły znajdziesz w naszej <a href="/privacy/#pl">polityce prywatności</a>.</p>
+              <input type="hidden" name="ml-submit" value="1">
+              <input type="hidden" name="anticsrf" value="true">
+            </form>
+          </div>
+          <div class="ml-form-successBody row-success sent" style="display:none" role="status">
+            <h3>Prawie gotowe!</h3>
+            <p>Sprawdź skrzynkę i kliknij link, aby potwierdzić zapis.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="studio" class="studio">
+      <div class="wrap">
+        <h2>Fungalware</h2>
+        <div class="cols">
+          <div>
+            <p>Fungalware to jednoosobowe studio. Tworzymy osobliwe gry pełne nadziei, o pleśni, mchu, grzybni i stworzeniach, które żyją pomiędzy nimi.</p>
+            <p>Nasze gry to Moving Oasis i Pod Kapeluszem. Powstają w C i SDL2, z pomocą narzędzi AI przy kodzie i grafice, pod kierunkiem autora.</p>
+          </div>
+          <div>
+            <h3>Kontakt</h3>
+            <p><a href="mailto:hello@fungalware.com">hello@fungalware.com</a></p>
+            <h3>Gdzie nas znaleźć</h3>
+            <p><a href="https://store.steampowered.com/app/4529580/Moving_Oasis/?l=polish">Steam</a> · <a href="https://x.com/fungalware">X</a> · <a href="https://www.youtube.com/@fungalware">YouTube</a></p>
+            <h3>Dla prasy</h3>
+            <p><a href="/pl/press/moving-oasis/">Materiały prasowe Moving Oasis</a> · <a href="/pl/press/under-the-cap/">Materiały prasowe Pod Kapeluszem</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap imprint">
+        <div class="footer-brand"><img src="/img/fungalware-logo.png" width="56" height="56" alt="" loading="lazy" decoding="async"><span>FUNGALWARE</span></div>
+        <p>© 2026 Fungalware. Gry są w produkcji, a ich funkcje mogą się zmienić. <a href="https://store.steampowered.com/app/4529580/Moving_Oasis/?l=polish">Steam</a> · <a href="https://x.com/fungalware">X</a> · <a href="https://www.youtube.com/@fungalware">YouTube</a> · <a href="/privacy/#pl">Prywatność</a></p>
+        <p>Fungalware to nazwa działalności Macieja Piątka, wpisanej do CEIDG. ul. mjr. Henryka Sucharskiego 29, 52-205 Wrocław, Polska. NIP 6912309925, REGON 545915281. Kontakt: <a href="mailto:hello@fungalware.com">hello@fungalware.com</a>.</p>
+      </div>
+    </footer>
+  </main>
+</div>
+<script>
+// The current Moving Oasis reel uses the same cut and sources as the studio site.
+(function () {
+  var box = document.querySelector('.player[data-clips]');
+  var video = box.querySelector('video');
+  var dots = box.querySelector('.dots');
+  var clips = box.dataset.clips.split(' ');
+  var labels = box.dataset.clipLabels.split('|');
+  var size = matchMedia('(max-width: 700px)').matches ? '480' : '720';
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var current = 0;
+  clips.forEach(function (name, index) {
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('aria-label', labels[index]);
+    button.addEventListener('click', function () { show(index, true); });
+    dots.appendChild(button);
+  });
+  function show(index, play) {
+    current = (index + clips.length) % clips.length;
+    video.poster = '/video/' + clips[current] + '.jpg';
+    video.src = '/video/' + clips[current] + '-' + size + '.mp4';
+    Array.from(dots.children).forEach(function (button, index) {
+      button.setAttribute('aria-pressed', String(index === current));
+    });
+    if (play) video.play().catch(function () {});
+  }
+  box.querySelector('.prev').onclick = function () { show(current - 1, true); };
+  box.querySelector('.next').onclick = function () { show(current + 1, true); };
+  var x0 = null;
+  box.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, {passive: true});
+  box.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0;
+    x0 = null;
+    if (Math.abs(dx) > 40) show(current + (dx < 0 ? 1 : -1), true);
+  });
+  video.addEventListener('ended', function () { if (!still) show(current + 1, true); });
+  show(0, false);
+})();
+</script>
+<script>
+// Play only the visible trailer, respecting reduced motion and user pauses.
+(function () {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      var video = entry.target;
+      if (entry.isIntersecting) {
+        if (!video.dataset.started) {
+          video.dataset.started = 'yes';
+          var promise = video.play();
+          if (promise) promise.catch(function () {});
+        } else if (video.dataset.resume === 'yes') {
+          video.play().catch(function () {});
+        }
+        video.dataset.resume = 'no';
+      } else {
+        video.dataset.resume = video.paused ? 'no' : 'yes';
+        if (!video.paused) video.pause();
+      }
+    });
+  }, {threshold: 0.35});
+  document.querySelectorAll('.game-trailer').forEach(function (video) { observer.observe(video); });
+})();
+</script>
+<script>
+function ml_webform_success_46906155() {
+  var $ = ml_jQuery || jQuery;
+  $('.ml-subscribe-form-46906155 .row-success').show();
+  $('.ml-subscribe-form-46906155 .row-form').hide();
+}
+</script>
+<script defer src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519"></script>
+</body>
+</html>

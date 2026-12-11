@@ -11,7 +11,7 @@ FEATURES
 
 FACTS
 Developer / Publisher: Fungalware (Maciej Piątek), Poland
-Status: The free demo and full game will launch together. Release date to be announced.
+Status: The full game and free demo launch January 11, 2027.
 Platforms: Windows and Linux / SteamOS (Steam)
 Steam: https://store.steampowered.com/app/5687430/
 Demo page (Coming Soon): https://store.steampowered.com/app/5687490/

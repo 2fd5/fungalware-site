@@ -24,16 +24,18 @@ ul{margin:0 0 12px;padding-left:22px}
 .meta{color:var(--ink-soft);font-size:14px}
 .lang{display:flex;gap:14px;font-size:14px;margin:0 0 24px}
 section+section{border-top:2px solid var(--rule);margin-top:48px;padding-top:32px}
+section:lang(zh-CN){--body:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;--game:var(--body);--brand:var(--body);font-family:var(--body)}
+section:lang(zh-CN) h1{font-weight:700}
 </style>
 </head>
 <body>
 <header class="top"><a href="../">FUNGALWARE</a></header>
 <main>
-<p class="lang"><a href="#en">English</a><a href="#pl">Polski</a></p>
+<nav class="lang" aria-label="Privacy policy languages"><a href="#en" lang="en">English</a><a href="#zh-cn" lang="zh-CN">简体中文</a><a href="#pl" lang="pl">Polski</a></nav>
 
 <section id="en" lang="en">
 <h1>Privacy</h1>
-<p class="meta">Last updated 22 October 2026</p>
+<p class="meta">Last updated 11 December 2026</p>
 
 <h2>Who we are</h2>
 <p>Fungalware is the trade name of Maciej Piątek, a sole trader registered in CEIDG (Poland), ul. mjr. Henryka Sucharskiego 29, 52-205 Wrocław, Poland, NIP 6912309925, REGON 545915281. We are the controller of the data described here. Questions or requests: <a href="mailto:hello@fungalware.com">hello@fungalware.com</a>.</p>
@@ -56,6 +58,7 @@ section+section{border-top:2px solid var(--rule);margin-top:48px;padding-top:32p
 
 <h2>This website</h2>
 <p>The site is hosted on GitHub Pages (GitHub, Inc.) and served through Cloudflare, Inc. Like any web host, they process technical data such as your IP address to deliver the page and protect it from abuse. We do not use analytics, advertising or tracking cookies, and our fonts are served from this site.</p>
+<p>We use the country reported by Cloudflare to choose the initial site language. The browser remembers that default for the session and stores any language you select on this device.</p>
 
 <h2>Your rights</h2>
 <p>You can ask us for access to your data, to correct it, to delete it, to restrict its use or to receive a copy, and you can object to its use. Write to <a href="mailto:hello@fungalware.com">hello@fungalware.com</a>. You can also complain to the Polish data protection authority, the President of the Personal Data Protection Office (Prezes UODO, ul. Stawki 2, 00-193 Warszawa, <a href="https://uodo.gov.pl">uodo.gov.pl</a>).</p>
@@ -63,7 +66,7 @@ section+section{border-top:2px solid var(--rule);margin-top:48px;padding-top:32p
 
 <section id="pl" lang="pl">
 <h1>Prywatność</h1>
-<p class="meta">Ostatnia aktualizacja: 22 października 2026</p>
+<p class="meta">Ostatnia aktualizacja: 11 grudnia 2026</p>
 
 <h2>Kim jesteśmy</h2>
 <p>Fungalware to nazwa skrócona działalności Maciej Piątek, wpisanej do CEIDG, ul. mjr. Henryka Sucharskiego 29, 52-205 Wrocław, NIP 6912309925, REGON 545915281. Jesteśmy administratorem opisanych tu danych. Pytania i wnioski: <a href="mailto:hello@fungalware.com">hello@fungalware.com</a>.</p>
@@ -86,9 +89,43 @@ section+section{border-top:2px solid var(--rule);margin-top:48px;padding-top:32p
 
 <h2>Ta strona</h2>
 <p>Strona jest hostowana w GitHub Pages (GitHub, Inc.) i udostępniana przez Cloudflare, Inc. Jak każdy hosting, przetwarzają one dane techniczne, np. adres IP, aby wyświetlić stronę i chronić ją przed nadużyciami. Nie używamy analityki, reklam ani ciasteczek śledzących, a fonty są serwowane z tej strony.</p>
+<p>Korzystamy z informacji o kraju przekazanej przez Cloudflare, aby dobrać początkowy język strony. Przeglądarka zapamiętuje domyślne ustawienie na czas sesji i zapisuje ręcznie wybrany język na Twoim urządzeniu.</p>
 
 <h2>Twoje prawa</h2>
 <p>Możesz żądać dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia przetwarzania lub otrzymania ich kopii, a także wnieść sprzeciw. Napisz na <a href="mailto:hello@fungalware.com">hello@fungalware.com</a>. Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa, <a href="https://uodo.gov.pl">uodo.gov.pl</a>).</p>
+<p><a href="/pl/">Wróć na polską stronę Fungalware</a></p>
+</section>
+
+<section id="zh-cn" lang="zh-CN">
+<h1>隐私政策</h1>
+<p class="meta">最后更新：2026 年 12 月 11 日</p>
+
+<h2>我们是谁</h2>
+<p>Fungalware 是 Maciej Piątek 在波兰 CEIDG 登记的个体经营名称。地址：ul. mjr. Henryka Sucharskiego 29, 52-205 Wrocław, Poland。NIP 6912309925，REGON 545915281。我们是本政策所述数据的控制者。如有问题或请求，请联系 <a href="mailto:hello@fungalware.com">hello@fungalware.com</a>。</p>
+
+<h2>邮件订阅</h2>
+<p>订阅《移动绿洲》消息时，我们会保存你的电子邮箱及同意记录，包括订阅与确认时间和所用的 IP 地址。我们仅用这些信息发送游戏动态，每年几次。处理依据为你的同意（《通用数据保护条例》第 6 条第 1 款 a 项）。</p>
+<p>订阅分两步：先提交表单，再点击邮件中的链接确认。每封邮件都提供退订链接。你可以随时撤回同意，这不影响此前发送的邮件。</p>
+<p>我们会保存你的邮箱，直至你退订或要求删除。退订后，除非你要求彻底删除，我们可能保留带有「已退订」标记的邮箱，以免误发邮件。</p>
+
+<h2>受托处理数据的服务商</h2>
+<p><a href="https://www.mailerlite.com/legal/privacy-policy">MailerLite</a>（立陶宛、欧盟的 UAB「MailerLite」）根据数据处理协议托管订阅名单并发送邮件。订阅表单加载 MailerLite 的脚本，页面加载和表单提交时，该服务会收到你的 IP 地址和浏览器信息。MailerLite 可能委托欧盟以外的分包处理方，并采取欧盟标准合同条款等保障措施。</p>
+
+<h2 id="playtest-zh-cn">《移动绿洲》测试：反馈和游戏会话数据</h2>
+<p>在游戏测试版和试玩版中，你可以从游戏内提交以下两类信息。仅在你主动选择发送时才会上传。</p>
+<ul>
+<li><b>反馈</b>（暂停 → Feedback）：你输入的文字、游戏版本、运行系统（Steam Deck、Linux 或 Windows）、地图及游玩时长。</li>
+<li><b>游戏会话数据</b>：游戏会在你的设备上记录按键和游戏内发生的事件（如城镇、生物和升级）。仅在你选择随反馈附上会话数据（Session data: included）或退出时选择发送并退出（Send &amp; exit）才会上传。日志不包含视频、截图、姓名、Steam 账号或设备 ID。游戏只保留最近五次会话，旧记录会被删除。未发送的日志会留在你的设备上。<a href="https://steamcommunity.com/app/4529580/discussions/">查看记录内容的示例</a>。</li>
+</ul>
+<p>我们仅使用这些信息定位游戏中难以理解或出现故障的地方，并在调整游戏时重放会话。处理依据为你选择发送时作出的同意（《通用数据保护条例》第 6 条第 1 款 a 项）。<a href="https://supabase.com/privacy">Supabase</a> 根据数据处理协议将数据存放在爱尔兰（欧盟）的服务器上。服务器会看到上传请求的 IP 地址。游戏发布后，我们会删除会话数据。如需删除某次会话，请发邮件至 hello@fungalware.com，或在 Steam 论坛告知游戏显示的文件夹名称（日期与时间）。</p>
+
+<h2>本网站</h2>
+<p>网站由 GitHub Pages（GitHub, Inc.）托管，并通过 Cloudflare, Inc. 提供访问。它们会处理 IP 地址等技术数据，以提供页面并防止滥用。我们不使用分析工具、广告或跟踪 Cookie。字体由本站提供。</p>
+<p>我们使用 Cloudflare 提供的国家或地区信息来选择网站的初始语言。浏览器会在本次会话中记住默认设置，并在你的设备上保存手动选定的语言。</p>
+
+<h2>你的权利</h2>
+<p>你可以要求访问、更正、删除、限制使用或获取你的数据副本，也可以反对使用你的数据。请联系 <a href="mailto:hello@fungalware.com">hello@fungalware.com</a>。你也可向波兰个人数据保护局局长（Prezes UODO，ul. Stawki 2, 00-193 Warszawa，<a href="https://uodo.gov.pl">uodo.gov.pl</a>）提出投诉。</p>
+<p><a href="/zh-cn/">返回 Fungalware 中文首页</a></p>
 </section>
 </main>
 </body>
