@@ -1,17 +1,17 @@
 Pod Kapeluszem (Under the Cap) — materiały prasowe Fungalware
 
-Rzuć kośćmi, zajrzyj pod kapelusz i wybierz sumę z pamięci.
-Złap rytm przy klasycznym stole, podejmuj szybkie decyzje w lewo lub w prawo i odkrywaj małą grzybową planetę między rundami. W darmowym demie zagrasz dwiema kośćmi przy klasycznym stole i w trybie Parzyste · Nieparzyste. Pełna gra daje dostęp do kolejnych kości, stołów i planety do odkrycia.
+Rzuć kośćmi, zerknij pod kapelusz i podaj sumę oczek z pamięci.
+Usiądź przy klasycznym stole albo spróbuj krótkich minigier, w których wybierasz jedną z dwóch odpowiedzi. W darmowym demie zagrasz dwiema kośćmi przy klasycznym stole i wypróbujesz tryb „Nieparzysta · Parzysta”. W pełnej grze czekają kolejne stoły, więcej kości i grzybowa planeta, po której możesz pojeździć rowerem.
 
 CECHY GRY
-- Klasyczny stół z dwiema do sześciu kośćmi w pełnej wersji
-- Szybka gra obejmuje parzystość, sumy, porównania i kolejne zasady
-- Opcjonalne sterowanie dwoma przyciskami w Szybkiej grze
-- Maleńka planeta do spacerów i odkrywania
+- Od dwóch do sześciu kości przy klasycznym stole w pełnej wersji
+- Minigry, w których sumujesz oczka, sprawdzasz parzystość i porównujesz wyniki
+- Opcjonalne sterowanie dwoma przyciskami w minigrach
+- Mała grzybowa planeta do zwiedzania pieszo i na rowerze
 
 INFORMACJE
 Producent i wydawca — Fungalware (Maciej Piątek), Polska
-Plan wydania — pełna gra i darmowe demo ukażą się 11 stycznia 2027 r.
+Premiera pełnej gry i darmowego dema — 11 stycznia 2027 r.
 Platformy — Windows i Linux / SteamOS (Steam)
 Steam — https://store.steampowered.com/app/5687430/?l=polish
 Strona dema (wkrótce) — https://store.steampowered.com/app/5687490/?l=polish
@@ -20,7 +20,7 @@ Materiały prasowe — https://fungalware.com/pl/press/under-the-cap/
 Kontakt — hello@fungalware.com
 
 MATERIAŁY
-Zrzuty pochodzą z rozgrywki. Grafiki promocyjne oznaczono oddzielnie.
-Zwiastun i zrzuty z pełnej gry mogą pokazywać zawartość spoza dema. Oddzielnie oznaczone materiały z dema pokazują rozgrywkę z dwiema kośćmi.
-Możesz użyć tych materiałów w publikacjach o grze, podając Fungalware jako źródło. W sprawie innych zastosowań skontaktuj się z nami.
-Fungalware korzysta z narzędzi AI wspierających tworzenie grafiki i kodu pod kierunkiem autora. Ilustracja na końcu zwiastuna pełnej wersji zawiera treści wygenerowane za pomocą AI.
+Zrzuty pochodzą z rozgrywki. Grafiki promocyjne są oznaczone osobno.
+Zwiastun i zrzuty z pełnej gry mogą pokazywać elementy, których nie ma w demie. Materiały oznaczone jako demo pokazują rozgrywkę z dwiema kośćmi.
+Możesz korzystać z tych materiałów w publikacjach o grze Pod Kapeluszem. Podaj Fungalware jako źródło. Jeśli chcesz użyć ich w innym celu, napisz do nas.
+Autor korzysta z narzędzi AI przy tworzeniu grafiki i kodu. Ilustracja na końcu zwiastuna pełnej wersji zawiera treści wygenerowane za pomocą AI.
