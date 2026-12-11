@@ -33,3 +33,16 @@ and update release language before merge. Never publish a dated release claim
 without confirmation. The newer Moving Oasis trailer is draft 4 (Dec 5);
 Under the Cap uses the Nov 24 gameplay cut until an approved replacement exists.
 Update the corresponding ZIP whenever its factsheet/assets change.
+
+## Site languages
+
+- English pages live at the existing URLs. Polish and Simplified Chinese use
+  `/pl/` and `/zh-cn/`, with corresponding pages for each press kit.
+- Edit the English HTML in place and the translations in `i18n/messages.tsv`,
+  then run `python3 tools/localize.py` and commit the generated pages. GitHub
+  Pages serves the committed HTML without a build step.
+- The language links save an explicit choice on the device. On a first visit,
+  the script uses Cloudflare's same-origin country response to choose Simplified
+  Chinese in China and English elsewhere. The localized URLs also work directly.
+- The Chinese Under the Cap kit has its own video and ZIP. Moving Oasis shares
+  media and a ZIP across languages. Keep localized factsheets in the relevant ZIPs.
