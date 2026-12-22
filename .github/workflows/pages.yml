@@ -1,0 +1,48 @@
+name: Publish Fungalware
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fungalware-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check translations and export the static pages
+        run: |
+          python3 tools/localize.py
+          git diff --exit-code --quiet
+          mkdir _site
+          git archive HEAD -- .nojekyll CNAME index.html community fonts i18n img pl press privacy video zh-cn | tar -x -C _site
+      - name: Insert the registered business details in the deployment only
+        env:
+          SITE_BUSINESS_DETAILS: ${{ secrets.SITE_BUSINESS_DETAILS }}
+        run: python3 tools/render-notice.py
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+          retention-days: 1
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

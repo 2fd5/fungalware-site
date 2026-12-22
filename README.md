@@ -1,13 +1,20 @@
 # fungalware.com
 
 The Fungalware studio website: static pages with Moving Oasis, Under the Cap and downloadable press kits.
-No build step.
+The source files contain placeholders for business details.
 
-To do before it goes live:
+## Publishing
 
-- GitHub Pages: deploy from `main`, root; `CNAME` holds fungalware.com
-  (the domain is at Cloudflare). Pages on a free account needs the repository
-  public.
+GitHub Pages is deployed by `.github/workflows/pages.yml` on pushes to
+`main`. Keep the Pages source set to GitHub Actions. The custom domain
+is fungalware.com and DNS is managed at Cloudflare.
+
+Store the public controller details in the GitHub Actions secret
+`SITE_BUSINESS_DETAILS` as a JSON object with three nonempty string fields,
+`LEGAL_NAME`, `REGISTERED_ADDRESS` and `NIP`. Run the publishing workflow
+again after updating it. The build inserts them into the exported privacy
+notice only. Do not commit the rendered page or put personal details in
+press kits. The deployed notice is public and requests no indexing.
 
 Art: AI-generated key art and logo directed by the developer (see the Moving
 Oasis repository's `assets/title/ART.md`).
