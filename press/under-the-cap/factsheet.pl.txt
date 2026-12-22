@@ -11,10 +11,10 @@ CECHY GRY
 
 INFORMACJE
 Producent i wydawca — Fungalware, Polska
-Premiera pełnej gry i darmowego dema — 11 stycznia 2027 r.
+Premiera pełnej gry i darmowego dema — 22 grudnia 2026 r.
 Platformy — Windows i Linux / SteamOS (Steam)
 Steam — https://store.steampowered.com/app/5687430/?l=polish
-Strona dema (wkrótce) — https://store.steampowered.com/app/5687490/?l=polish
+Darmowe demo na Steam — https://store.steampowered.com/app/5687490/?l=polish
 Strona studia — https://fungalware.com/pl/
 Materiały prasowe — https://fungalware.com/pl/press/under-the-cap/
 Kontakt — hello@fungalware.com

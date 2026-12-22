@@ -11,10 +11,10 @@ FEATURES
 
 FACTS
 Developer / Publisher: Fungalware, Poland
-Status: The full game and free demo launch January 11, 2027.
+Release date: December 22, 2026
 Platforms: Windows and Linux / SteamOS (Steam)
 Steam: https://store.steampowered.com/app/5687430/
-Demo page (Coming Soon): https://store.steampowered.com/app/5687490/
+Free demo on Steam: https://store.steampowered.com/app/5687490/
 Website: https://fungalware.com/
 Press: https://fungalware.com/press/under-the-cap/
 Contact: hello@fungalware.com

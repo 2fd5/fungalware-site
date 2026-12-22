@@ -64,7 +64,7 @@ def translate_url(value, page, lang):
         "/press/under-the-cap/trailer.mp4", "/press/under-the-cap/under-the-cap-press-kit.zip",
     }:
         path = prefix + path
-        return urlunsplit(url._replace(path=path, query=""))
+        return urlunsplit(url._replace(path=path, query=url.query if path.endswith(".zip") else ""))
     return urlunsplit(url._replace(path=path))
 
 
