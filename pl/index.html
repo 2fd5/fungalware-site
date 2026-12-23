@@ -98,6 +98,18 @@ footer .wrap{padding-block:0}
 .cap-section{border-top:4px solid var(--rule)}
 .cap-section .cta{margin:20px 0 0}.cap-section .wide{box-shadow:6px 8px 0 rgba(34,48,58,.18);margin:0}
 .cap-section .facts{margin-bottom:20px}
+#paper{margin-top:24px;border:3px solid var(--teal);background:radial-gradient(#9b552526 .85px,transparent 1px) 0 0/4px 4px,#ffda79;color:var(--teal);box-shadow:5px 6px 0 var(--teal);padding:0 15px 12px;scroll-margin-top:24px}
+.paper-strip,#paper strong{font:400 13px/1.3 var(--brand);text-transform:uppercase;letter-spacing:.045em}
+.paper-strip{background:var(--teal);color:var(--cream);margin:0 -15px 14px;padding:6px 14px;text-align:center}
+.paper-copy{display:flow-root}
+.paper-copy img{float:right;width:27%;height:auto;margin:6px 4px 10px 12px;transform:rotate(7deg);border:1px solid var(--teal);box-shadow:3px 4px var(--teal)}
+#paper h3{font:400 clamp(29px,3vw,39px)/1 var(--game);letter-spacing:0;color:#a52b17;text-shadow:2px 2px #fff3cc;margin-bottom:8px}
+#paper p{font:650 16px/1.24 var(--body);margin:0 0 8px}
+#paper strong{display:block;border-top:2px dashed currentColor;padding-top:9px}
+.paper-files{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0 9px}
+.paper-files a{background:var(--teal);color:#fff;padding:7px 8px;font:700 14px/1.3 var(--body);text-decoration:none}
+.paper-files a:hover,.paper-files a:focus-visible{background:#a52b17;text-decoration:underline}
+#paper small{display:block;font:italic 13px/1.25 var(--body)}
 .gallery-title{margin:0 0 16px}
 .shots a:hover img{outline:3px solid var(--teal)}
 .player .nav{position:absolute;z-index:1;top:50%;transform:translateY(-50%);width:48px;height:64px;border:0;border-radius:2px;background:rgba(36,29,51,.72);color:var(--cream);font:400 40px/1 var(--brand);cursor:pointer;opacity:0;transition:opacity .2s}
@@ -200,7 +212,6 @@ footer .wrap{padding-block:0}
           <p>Rzuć kośćmi. Masz chwilę, żeby zobaczyć, co wypadło. Potem podaj sumę oczek z pamięci. Możesz zostać przy klasycznym stole albo sprawdzić refleks w krótkich minigrach.</p>
           <p>Między rundami wsiądź na rower albo rusz pieszo po małej grzybowej planecie. Warto czasem zboczyć ze ścieżki.</p>
           <div class="cta"><a class="pill" href="https://store.steampowered.com/app/5687430/Under_The_Cap/?l=polish">Kup na Steam</a><a class="pill ghost" href="https://store.steampowered.com/app/5687490/?l=polish">Wypróbuj darmowe demo</a><a class="pill ghost" href="/pl/press/under-the-cap/">Materiały prasowe</a></div>
-          <div id="paper"><p><strong>Bezpłatna wersja papierowa · PDF</strong><br>Wydrukuj jedną stronę A4, wytnij pocztówkę i 12 kart, a potem rozegraj sześć rund.</p><p><a lang="en" href="/press/under-the-cap/paper/under-the-cap-en.pdf?v=1" download>English</a> · <a lang="pl" href="/press/under-the-cap/paper/under-the-cap-pl.pdf?v=1" download>Polski</a> · <a lang="zh-cn" href="/press/under-the-cap/paper/under-the-cap-zh-cn.pdf?v=1" download>简体中文</a> · <a lang="ja" href="/press/under-the-cap/paper/under-the-cap-ja.pdf?v=1" download>日本語</a> · <a lang="ko" href="/press/under-the-cap/paper/under-the-cap-ko.pdf?v=1" download>한국어</a></p></div>
 
           <div class="features">
             <div><h3>Klasyczny stół</h3><p>Zacznij od dwóch kości. W pełnej wersji możesz z czasem grać nawet sześcioma.</p></div>
@@ -210,7 +221,21 @@ footer .wrap{padding-block:0}
           <ul class="facts"><li>Gra jednoosobowa</li><li>Windows i Linux</li><li>Klawiatura, mysz i kontroler</li><li>Minigry z opcją sterowania dwoma przyciskami</li></ul>
           <p style="font-size:14px;margin-top:14px">Pełna wersja gry i bezpłatne demo są już dostępne na Steam. W demie zagrasz dwiema kośćmi przy klasycznym stole albo w trybie „Nieparzysta · Parzysta”. W pełnej wersji są też kolejne stoły, więcej kości i planeta do zwiedzania.</p>
         </div>
-        <img class="wide" src="/press/under-the-cap/art/under-the-cap-cover-retouched.jpg" alt="Logo gry Pod Kapeluszem nad zieloną planetą z grzybową chatką." loading="lazy" decoding="async">
+        <div class="cap-art">
+          <img class="wide" src="/press/under-the-cap/art/under-the-cap-cover-retouched.jpg" alt="Logo gry Pod Kapeluszem nad zieloną planetą z grzybową chatką." loading="lazy" decoding="async">
+          <aside id="paper">
+            <div class="paper-strip">Drukuj i graj • A4 • PDF</div>
+            <div class="paper-copy">
+              <img src="/press/under-the-cap/paper/sheet.png" alt="" width="609" height="860" loading="lazy">
+              <h3>Darmowa edycja papierowa</h3>
+              <p>Rozbłysk słoneczny? Granat EMP? Graj dalej na papierze.</p>
+              <p>Jeden arkusz. Dwanaście kart. Sześć rund.</p>
+            </div>
+            <strong>Pobierz, wytnij i graj</strong>
+            <div class="paper-files"><a lang="en" href="/press/under-the-cap/paper/under-the-cap-en.pdf?v=1" download>English</a><a lang="pl" href="/press/under-the-cap/paper/under-the-cap-pl.pdf?v=1" download>Polski</a><a lang="zh-cn" href="/press/under-the-cap/paper/under-the-cap-zh-cn.pdf?v=1" download>简体中文</a><a lang="ja" href="/press/under-the-cap/paper/under-the-cap-ja.pdf?v=1" download>日本語</a><a lang="ko" href="/press/under-the-cap/paper/under-the-cap-ko.pdf?v=1" download>한국어</a></div>
+            <small>Baterie tylko do latarki. Przy ognisku też można grać. Byle karty trzymać z dala od ognia.</small>
+          </aside>
+        </div>
       </div>
     </section>
     <section class="reel" aria-label="Zwiastun gry Pod Kapeluszem">
