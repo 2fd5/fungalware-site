@@ -1,10 +1,6 @@
 # Media provenance
 
-- Moving Oasis screenshots: the six December 4–5 gameplay stills from the
-  studio site's main branch. The homepage and press page
-  share those same files. The archive includes the same stills at 1280×720.
-- Moving Oasis video: the homepage uses the December 4–5 gameplay reel from
-  main. The press kit retains trailer v3 draft 4 (1920×1080).
+- Moving Oasis press kit, 30 December 2026. Eight 4K Steam demo screenshots from the 00:02 recording. The two 1080p films use the 10:59 run. The trailer uses music by 2fd5 and the one-minute gameplay edit retains game audio. The promotional images use the Głowacz gameplay frame and game logo.
 - Under the Cap dice screenshots: 1920×1080 captures from game commits
   df46f66 and 8937659 (December 5), using the full release candidate and the
   separate two-dice demo.

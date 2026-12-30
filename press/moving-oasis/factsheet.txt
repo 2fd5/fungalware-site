@@ -11,17 +11,17 @@ FEATURES
 
 FACTS
 Developer / Publisher: Fungalware, Poland
-Status: Free demo coming soon. Full game planned for 2027.
+Status: Free demo available now on Steam. Full game planned for 2027.
 Platforms: Windows and Linux / SteamOS (Steam)
 Steam: https://store.steampowered.com/app/4529580/
-Demo page (Coming Soon): https://store.steampowered.com/app/5557080/
+Free demo: https://store.steampowered.com/app/5557080/
 Website: https://fungalware.com/
 Press: https://fungalware.com/press/moving-oasis/
 Contact: hello@fungalware.com
 
 MEDIA
 Screenshots are actual gameplay. Artwork is promotional art, not gameplay.
-The full-game trailer and screenshots may show content unavailable in the demo.
+Both videos and all eight screenshots come from the Steam demo.
 For editorial/creator coverage of the game, you may use these supplied game media
 with attribution to Fungalware. Please contact us for other uses.
 Some store and in-game artwork was made with AI image tools under the developer’s direction, then selected, edited and composited by the developer.
