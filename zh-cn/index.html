@@ -7,7 +7,7 @@
 <meta name="description" content="Fungalware 是开发《移动绿洲》和《菌盖之下》的独立游戏工作室。欢迎在 Steam 上了解我们的游戏，或下载媒体素材。">
 <meta property="og:title" content="Fungalware · 移动绿洲与菌盖之下">
 <meta property="og:description" content="两个小世界：让绿洲重获生机，在小小的蘑菇星球上掷骰子。">
-<meta property="og:image" content="https://fungalware.com/img/moving-oasis-wide.jpg">
+<meta property="og:image" content="https://fungalware.com/press/moving-oasis/art/moving-oasis-wide.jpg?v=20261230">
 <link rel="stylesheet" href="/fonts/fonts.css">
 <style>
 /* Layout: a grey cartridge band down the left edge (the box art's FUNGALWARE
@@ -29,11 +29,16 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offse
 .band{background:var(--band);position:sticky;top:0;height:100vh;display:flex;align-items:center;justify-content:center;box-shadow:inset -3px 0 0 rgba(0,0,0,.12)}
 .band span{writing-mode:vertical-rl;transform:rotate(180deg);font:400 44px/1 var(--brand);letter-spacing:.06em;color:var(--band-ink);text-shadow:0 2px 0 rgba(0,0,0,.18)}
 main{min-width:0}
-.hero{position:relative;overflow:hidden;background:#6fb7e6}
-.hero img.art{display:block;width:100%;height:min(78vh,760px);object-fit:cover;object-position:62% 50%}
-.hero .over{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-start;gap:14px;padding:clamp(20px,5vw,64px)}
-.hero .logo{width:min(560px,78%);filter:drop-shadow(4px 7px 0 rgba(8,24,30,.35))}
-.hero .line{max-width:30ch;margin:0;font:600 clamp(17px,2.2vw,22px)/1.35 var(--body);color:var(--ink);background:var(--paper);padding:8px 14px;border-radius:2px;box-shadow:3px 4px 0 rgba(0,0,0,.18);transform:rotate(-.6deg)}
+.hero{position:relative;overflow:hidden;background:#0a1c26;isolation:isolate}
+.hero picture{position:absolute;inset:0 22% 0 0;z-index:-1;mask-image:linear-gradient(to right,#000 70%,transparent)}
+.hero img.art{display:block;width:100%;height:100%;object-fit:cover;object-position:46% 50%}
+.hero .over{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:18px;width:43%;margin-left:auto;padding:clamp(28px,3vw,56px) clamp(20px,3vw,60px)}
+.hero .logo{width:min(420px,86%);height:auto}
+.hero .line{max-width:34ch;margin:0;font:600 clamp(17px,1.55vw,23px)/1.35 var(--body);color:var(--paper);text-wrap:balance}
+.hero .cta{justify-content:center;max-width:450px}
+.hero .pill{background:var(--cream);color:var(--teal);font-size:14px}
+.hero .pill.ghost{color:var(--cream);background:transparent;box-shadow:inset 0 0 0 1px #fff6c280}
+.hero .pill:hover{background:#96e6d3;color:var(--teal)}
 .cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .pill{display:inline-block;font:400 15px/1 var(--brand);letter-spacing:.04em;text-transform:uppercase;padding:12px 16px;border-radius:2px;background:var(--teal);color:var(--cream);text-decoration:none}
 .pill.ghost{background:rgba(243,236,220,.92);color:var(--teal)}
@@ -88,7 +93,7 @@ footer .wrap{padding-block:0}
 .site-nav .mark{display:flex;gap:8px;align-items:center}
 .site-nav img{width:32px;height:32px;object-fit:contain}
 .kicker{font:400 13px/1.4 var(--brand);text-transform:uppercase;letter-spacing:.08em;color:var(--teal);margin-bottom:10px}
-.hero .release{font-size:15px;color:var(--ink);background:var(--paper);padding:5px 10px;border-radius:2px;width:max-content;max-width:100%;margin:0}
+.hero .release{font-size:14px;color:#c0d7dc;text-wrap:balance;margin:0}
 .reel{background:var(--goo)}
 .reel .wrap{padding-block:32px}
 .player{position:relative;max-width:100%;aspect-ratio:16/9;border-radius:3px;overflow:hidden;box-shadow:6px 8px 0 rgba(0,0,0,.35);background:#000}
@@ -120,7 +125,7 @@ footer .wrap{padding-block:0}
 .player .dots button{width:12px;height:12px;padding:0;border:2px solid var(--cream);border-radius:50%;background:transparent;cursor:pointer}
 .player .dots button[aria-pressed=true]{background:var(--cream)}
 .reel .cap{margin:12px 0 0;font-size:14px;color:#c9bfe0;max-width:none}
-/* Screenshots: fresh captures from the game, no HUD. */
+@media (min-width:1000px){.shots.oasis{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .shots img{display:block;width:100%;height:auto;border-radius:3px}
 @media (max-width:820px){
@@ -129,7 +134,12 @@ footer .wrap{padding-block:0}
   .band span{writing-mode:horizontal-tb;transform:none;font-size:26px}
   .game,.studio .cols,.news .wrap{grid-template-columns:1fr}
   .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .hero img.art{height:62vh}
+  .hero picture{position:static;mask-image:none;display:block}
+  .hero img.art{height:auto}
+  .hero .logo{display:none}
+  .hero .over{width:100%;padding:20px 14px 26px;gap:14px}
+  .hero .pill{font-size:13px;padding:12px}
+
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -151,14 +161,17 @@ footer .wrap{padding-block:0}
     <!-- language-nav --><div class="language-switcher" role="group" aria-label="网站语言"><a href="/?lang=en" hreflang="en" lang="en">English</a><a href="/zh-cn/" hreflang="zh-CN" lang="zh-CN" aria-current="page">简体中文</a><a href="/pl/" hreflang="pl" lang="pl">Polski</a></div><!-- /language-nav -->
 </nav>
     <section id="moving-oasis" class="hero" aria-label="移动绿洲">
-      <img class="art" src="/img/moving-oasis-key-art.jpg" alt="一辆蓝绿色战车用水柱冲退黑色黏液。麻雀和松鼠正把一只耳廓狐拉出来，远处是生锈的油轮和一台带齿的机器。">
+      <picture>
+        <source media="(max-width:820px)" srcset="/press/moving-oasis/art/moving-oasis-wide.jpg?v=20261230">
+        <img class="art" src="/press/moving-oasis/art/moving-oasis-key-art.jpg?v=20261230" alt="《移动绿洲》宣传主视觉" fetchpriority="high">
+      </picture>
       <div class="over">
-        <img class="logo" src="/img/moving-oasis-logo.png" alt="移动绿洲">
+        <img class="logo" src="/press/moving-oasis/art/moving-oasis-logo.png?v=20261230" alt="移动绿洲">
         <p class="line">驾驶喷水战车，冲退黑色黏液，让沙漠重现绿意。</p>
         <div class="cta">
           <a class="pill" href="https://store.steampowered.com/app/5557080/?l=schinese">Steam 免费试玩版</a>
           <a class="pill ghost" href="https://store.steampowered.com/app/4529580/Moving_Oasis/?l=schinese">在 Steam 加入愿望单</a>
-          <a class="pill ghost" href="#game">关于游戏</a>
+          <a class="pill ghost" href="https://youtu.be/oS0uenBDy_M">观看完整预告片</a>
           <a class="pill ghost" href="/zh-cn/press/moving-oasis/">媒体资料包</a>
         </div>
         <p class="release">免费试玩版现已在 Steam 上推出 · 完整版计划于 2027 年发售</p>
@@ -167,13 +180,13 @@ footer .wrap{padding-block:0}
 
     <section class="reel" aria-label="《移动绿洲》实机片段">
       <div class="wrap">
-        <div class="player" data-clips="wash oasis water swarm defend night" data-clip-labels="冲退黏液|绿洲|为小镇浇水|黏液群|小镇防御|夜间巡逻">
-          <video class="game-trailer" muted playsinline controls preload="metadata" poster="/video/wash.jpg" aria-label="《移动绿洲》开发版本实机画面"></video>
+        <div class="player" data-clips="01-wash 02-goo 03-grow 04-wake 05-animals" data-clip-labels="切断黏液|夜间战斗|让沙漠重现绿色|建设小镇|解救动物">
+          <video class="game-trailer" muted playsinline controls preload="metadata" poster="/video/oasis/01-wash.jpg" aria-label="《移动绿洲》开发版本实机画面"></video>
           <button class="nav prev" type="button" aria-label="上一个片段">‹</button>
           <button class="nav next" type="button" aria-label="下一个片段">›</button>
           <div class="dots" role="group" aria-label="实机片段"></div>
         </div>
-        <p class="cap">2026 年 12 月开发版本的实机画面。游戏仍在制作中。 <a href="/zh-cn/press/moving-oasis/#trailer">观看完整预告片</a>.</p>
+        <p class="cap"><a href="https://youtu.be/oS0uenBDy_M">观看完整预告片</a> · <a href="https://youtu.be/7Fz8qDitg4s">60 秒实机演示</a> · <a href="/zh-cn/press/moving-oasis/#trailer">下载 MP4</a></p>
       </div>
     </section>
 
@@ -190,18 +203,20 @@ footer .wrap{padding-block:0}
           <li>单人游戏</li><li>PC 和 Steam Deck</li><li>鼠标、键盘或手柄</li><li>英语和波兰语</li>
         </ul>
       </div>
-      <img class="tall" src="/img/moving-oasis-tall.jpg" alt="《移动绿洲》主视觉：蓝绿色战车近景，车灯像一双友善的眼睛。战车在蘑菇塔和生锈船只旁喷水冲退黏液。">
+      <img class="tall" src="/press/moving-oasis/art/moving-oasis-tall.jpg?v=20261230" alt="《移动绿洲》主视觉" width="748" height="896" loading="lazy">
     </section>
 
     <section class="wrap" aria-label="《移动绿洲》截图">
       <h3 class="gallery-title">移动绿洲 · 游戏截图</h3>
-      <div class="shots">
-        <a href="/img/screens/wash-goo.jpg"><img src="/img/screens/wash-goo.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="白天，战车用长长的水柱在黑色黏液中冲开一条浅色道路。"></a>
-        <a href="/img/screens/green-oasis.jpg"><img src="/img/screens/green-oasis.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="白天，战车灌溉绿洲。细细的水流将蘑菇小镇、池塘、棕榈树、蓝色灌木和岩石下的泉眼连在一起。"></a>
-        <a href="/img/screens/oasis-town.jpg"><img src="/img/screens/oasis-town.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="一道绿带从蘑菇小镇和池塘延伸到岩石下的泉眼，一旁是蓝色灌木和战车。"></a>
-        <a href="/img/screens/town-ring.jpg"><img src="/img/screens/town-ring.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="夜里，黑色黏液围住了蘑菇小镇，发光的身影从黑暗中浮现。"></a>
-        <a href="/img/screens/night-swarm.jpg"><img src="/img/screens/night-swarm.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="几道发着紫光的身影涌向蘑菇小镇，战车喷水将它们冲退。"></a>
-        <a href="/img/screens/headlights.jpg"><img src="/img/screens/headlights.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="战车把水洒向蘑菇小镇，车灯划破夜色。"></a>
+      <div class="shots oasis">
+        <a href="/press/moving-oasis/screenshots/01.jpg"><img src="/press/moving-oasis/screenshots-thumbs/01.jpg" width="800" height="450" loading="lazy" decoding="async" alt="水柱挡住了逼近小镇的高个怪物。"></a>
+        <a href="/press/moving-oasis/screenshots/02.jpg"><img src="/press/moving-oasis/screenshots-thumbs/02.jpg" width="800" height="450" loading="lazy" decoding="async" alt="扇形水流冲走沙地上的黑色黏液。"></a>
+        <a href="/press/moving-oasis/screenshots/03.jpg"><img src="/press/moving-oasis/screenshots-thumbs/03.jpg" width="800" height="450" loading="lazy" decoding="async" alt="夜幕降临，蘑菇小镇亮起灯光。"></a>
+        <a href="/press/moving-oasis/screenshots/04.jpg"><img src="/press/moving-oasis/screenshots-thumbs/04.jpg" width="800" height="450" loading="lazy" decoding="async" alt="水箱战车在绿洲边缘迎战。"></a>
+        <a href="/press/moving-oasis/screenshots/05.jpg"><img src="/press/moving-oasis/screenshots-thumbs/05.jpg" width="800" height="450" loading="lazy" decoding="async" alt="嫩芽沿着水流在沙丘上生长。"></a>
+        <a href="/press/moving-oasis/screenshots/06.jpg"><img src="/press/moving-oasis/screenshots-thumbs/06.jpg" width="800" height="450" loading="lazy" decoding="async" alt="水箱战车向搁浅的油轮喷水。"></a>
+        <a href="/press/moving-oasis/screenshots/07.jpg"><img src="/press/moving-oasis/screenshots-thumbs/07.jpg" width="800" height="450" loading="lazy" decoding="async" alt="绿色小径连接着两座蘑菇小镇。"></a>
+        <a href="/press/moving-oasis/screenshots/08.jpg"><img src="/press/moving-oasis/screenshots-thumbs/08.jpg" width="800" height="450" loading="lazy" decoding="async" alt="车灯照出了黑暗中的怪物。"></a>
       </div>
     </section>
 
@@ -321,14 +336,14 @@ footer .wrap{padding-block:0}
   </main>
 </div>
 <script>
-// The current Moving Oasis reel uses the same cut and sources as the studio site.
+// Steam description clips, in store order.
 (function () {
   var box = document.querySelector('.player[data-clips]');
   var video = box.querySelector('video');
   var dots = box.querySelector('.dots');
   var clips = box.dataset.clips.split(' ');
   var labels = box.dataset.clipLabels.split('|');
-  var size = matchMedia('(max-width: 700px)').matches ? '480' : '720';
+  var size = matchMedia('(max-width: 700px)').matches ? '480' : '658';
   var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var current = 0;
   clips.forEach(function (name, index) {
@@ -340,8 +355,8 @@ footer .wrap{padding-block:0}
   });
   function show(index, play) {
     current = (index + clips.length) % clips.length;
-    video.poster = '/video/' + clips[current] + '.jpg';
-    video.src = '/video/' + clips[current] + '-' + size + '.mp4';
+    video.poster = '/video/oasis/' + clips[current] + '.jpg';
+    video.src = '/video/oasis/' + clips[current] + '-' + size + '.mp4';
     Array.from(dots.children).forEach(function (button, index) {
       button.setAttribute('aria-pressed', String(index === current));
     });

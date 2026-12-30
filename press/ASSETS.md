@@ -1,5 +1,6 @@
 # Media provenance
 
+- The Moving Oasis homepage shares the press gallery and art. The five short videos in video/oasis use the Steam description edits, with a 480p version for small screens.
 - Moving Oasis press kit, 30 December 2026. Eight 4K Steam demo screenshots from the 00:02 recording. The two 1080p films use the 10:59 run. The trailer uses music by 2fd5 and the one-minute gameplay edit retains game audio. The promotional images use the Głowacz gameplay frame and game logo.
 - Under the Cap dice screenshots: 1920×1080 captures from game commits
   df46f66 and 8937659 (December 5), using the full release candidate and the

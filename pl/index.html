@@ -7,7 +7,7 @@
 <meta name="description" content="Fungalware to niezależne studio tworzące Moving Oasis i Pod Kapeluszem. Zobacz nasze gry na Steam i pobierz materiały prasowe.">
 <meta property="og:title" content="Fungalware · Moving Oasis i Pod Kapeluszem">
 <meta property="og:description" content="Dwa małe światy. Przywróć życie oazie i zagraj w kości na maleńkiej grzybowej planecie.">
-<meta property="og:image" content="https://fungalware.com/img/moving-oasis-wide.jpg">
+<meta property="og:image" content="https://fungalware.com/press/moving-oasis/art/moving-oasis-wide.jpg?v=20261230">
 <link rel="stylesheet" href="/fonts/fonts.css">
 <style>
 /* Layout: a grey cartridge band down the left edge (the box art's FUNGALWARE
@@ -29,11 +29,16 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offse
 .band{background:var(--band);position:sticky;top:0;height:100vh;display:flex;align-items:center;justify-content:center;box-shadow:inset -3px 0 0 rgba(0,0,0,.12)}
 .band span{writing-mode:vertical-rl;transform:rotate(180deg);font:400 44px/1 var(--brand);letter-spacing:.06em;color:var(--band-ink);text-shadow:0 2px 0 rgba(0,0,0,.18)}
 main{min-width:0}
-.hero{position:relative;overflow:hidden;background:#6fb7e6}
-.hero img.art{display:block;width:100%;height:min(78vh,760px);object-fit:cover;object-position:62% 50%}
-.hero .over{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-start;gap:14px;padding:clamp(20px,5vw,64px)}
-.hero .logo{width:min(560px,78%);filter:drop-shadow(4px 7px 0 rgba(8,24,30,.35))}
-.hero .line{max-width:30ch;margin:0;font:600 clamp(17px,2.2vw,22px)/1.35 var(--body);color:var(--ink);background:var(--paper);padding:8px 14px;border-radius:2px;box-shadow:3px 4px 0 rgba(0,0,0,.18);transform:rotate(-.6deg)}
+.hero{position:relative;overflow:hidden;background:#0a1c26;isolation:isolate}
+.hero picture{position:absolute;inset:0 22% 0 0;z-index:-1;mask-image:linear-gradient(to right,#000 70%,transparent)}
+.hero img.art{display:block;width:100%;height:100%;object-fit:cover;object-position:46% 50%}
+.hero .over{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:18px;width:43%;margin-left:auto;padding:clamp(28px,3vw,56px) clamp(20px,3vw,60px)}
+.hero .logo{width:min(420px,86%);height:auto}
+.hero .line{max-width:34ch;margin:0;font:600 clamp(17px,1.55vw,23px)/1.35 var(--body);color:var(--paper);text-wrap:balance}
+.hero .cta{justify-content:center;max-width:450px}
+.hero .pill{background:var(--cream);color:var(--teal);font-size:14px}
+.hero .pill.ghost{color:var(--cream);background:transparent;box-shadow:inset 0 0 0 1px #fff6c280}
+.hero .pill:hover{background:#96e6d3;color:var(--teal)}
 .cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .pill{display:inline-block;font:400 15px/1 var(--brand);letter-spacing:.04em;text-transform:uppercase;padding:12px 16px;border-radius:2px;background:var(--teal);color:var(--cream);text-decoration:none}
 .pill.ghost{background:rgba(243,236,220,.92);color:var(--teal)}
@@ -88,7 +93,7 @@ footer .wrap{padding-block:0}
 .site-nav .mark{display:flex;gap:8px;align-items:center}
 .site-nav img{width:32px;height:32px;object-fit:contain}
 .kicker{font:400 13px/1.4 var(--brand);text-transform:uppercase;letter-spacing:.08em;color:var(--teal);margin-bottom:10px}
-.hero .release{font-size:15px;color:var(--ink);background:var(--paper);padding:5px 10px;border-radius:2px;width:max-content;max-width:100%;margin:0}
+.hero .release{font-size:14px;color:#c0d7dc;text-wrap:balance;margin:0}
 .reel{background:var(--goo)}
 .reel .wrap{padding-block:32px}
 .player{position:relative;max-width:100%;aspect-ratio:16/9;border-radius:3px;overflow:hidden;box-shadow:6px 8px 0 rgba(0,0,0,.35);background:#000}
@@ -120,7 +125,7 @@ footer .wrap{padding-block:0}
 .player .dots button{width:12px;height:12px;padding:0;border:2px solid var(--cream);border-radius:50%;background:transparent;cursor:pointer}
 .player .dots button[aria-pressed=true]{background:var(--cream)}
 .reel .cap{margin:12px 0 0;font-size:14px;color:#c9bfe0;max-width:none}
-/* Screenshots: fresh captures from the game, no HUD. */
+@media (min-width:1000px){.shots.oasis{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .shots img{display:block;width:100%;height:auto;border-radius:3px}
 @media (max-width:820px){
@@ -129,7 +134,12 @@ footer .wrap{padding-block:0}
   .band span{writing-mode:horizontal-tb;transform:none;font-size:26px}
   .game,.studio .cols,.news .wrap{grid-template-columns:1fr}
   .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .hero img.art{height:62vh}
+  .hero picture{position:static;mask-image:none;display:block}
+  .hero img.art{height:auto}
+  .hero .logo{display:none}
+  .hero .over{width:100%;padding:20px 14px 26px;gap:14px}
+  .hero .pill{font-size:13px;padding:12px}
+
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -151,14 +161,17 @@ footer .wrap{padding-block:0}
     <!-- language-nav --><div class="language-switcher" role="group" aria-label="Język strony"><a href="/?lang=en" hreflang="en" lang="en">English</a><a href="/zh-cn/" hreflang="zh-CN" lang="zh-CN">简体中文</a><a href="/pl/" hreflang="pl" lang="pl" aria-current="page">Polski</a></div><!-- /language-nav -->
 </nav>
     <section id="moving-oasis" class="hero" aria-label="Moving Oasis">
-      <img class="art" src="/img/moving-oasis-key-art.jpg" alt="Turkusowy czołg odpycha czarną maź strumieniem wody. Wróbel i wiewiórka wyciągają z niej fenka, a w tle widać zardzewiały tankowiec i zębatą maszynę.">
+      <picture>
+        <source media="(max-width:820px)" srcset="/press/moving-oasis/art/moving-oasis-wide.jpg?v=20261230">
+        <img class="art" src="/press/moving-oasis/art/moving-oasis-key-art.jpg?v=20261230" alt="Główna grafika promocyjna Moving Oasis" fetchpriority="high">
+      </picture>
       <div class="over">
-        <img class="logo" src="/img/moving-oasis-logo.png" alt="Moving Oasis">
+        <img class="logo" src="/press/moving-oasis/art/moving-oasis-logo.png?v=20261230" alt="Moving Oasis">
         <p class="line">Poprowadź czołg, który strzela wodą. Odeprzyj czarną maź i zazieleń pustynię.</p>
         <div class="cta">
           <a class="pill" href="https://store.steampowered.com/app/5557080/?l=polish">Darmowe demo na Steam</a>
           <a class="pill ghost" href="https://store.steampowered.com/app/4529580/Moving_Oasis/?l=polish">Dodaj do listy życzeń na Steam</a>
-          <a class="pill ghost" href="#game">O grze</a>
+          <a class="pill ghost" href="https://youtu.be/oS0uenBDy_M">Obejrzyj pełny zwiastun</a>
           <a class="pill ghost" href="/pl/press/moving-oasis/">Materiały prasowe</a>
         </div>
         <p class="release">Darmowe demo dostępne na Steam · Pełna wersja planowana na 2027 rok</p>
@@ -167,13 +180,13 @@ footer .wrap{padding-block:0}
 
     <section class="reel" aria-label="Fragmenty rozgrywki Moving Oasis">
       <div class="wrap">
-        <div class="player" data-clips="wash oasis water swarm defend night" data-clip-labels="Spłukiwanie mazi|Zielona oaza|Podlewanie osady|Napór mazi|Obrona osady|Nocny patrol">
-          <video class="game-trailer" muted playsinline controls preload="metadata" poster="/video/wash.jpg" aria-label="Moving Oasis, rozgrywka z wersji w trakcie produkcji"></video>
+        <div class="player" data-clips="01-wash 02-goo 03-grow 04-wake 05-animals" data-clip-labels="Odcinanie mazi|Nocna walka|Zazielenianie pustyni|Rozbudowa osady|Ratowanie zwierząt">
+          <video class="game-trailer" muted playsinline controls preload="metadata" poster="/video/oasis/01-wash.jpg" aria-label="Moving Oasis, rozgrywka z wersji w trakcie produkcji"></video>
           <button class="nav prev" type="button" aria-label="Poprzedni klip">‹</button>
           <button class="nav next" type="button" aria-label="Następny klip">›</button>
           <div class="dots" role="group" aria-label="Klipy"></div>
         </div>
-        <p class="cap">Rozgrywka z wersji z grudnia 2026 r. Gra jest w trakcie produkcji. <a href="/pl/press/moving-oasis/#trailer">Obejrzyj pełny zwiastun</a>.</p>
+        <p class="cap"><a href="https://youtu.be/oS0uenBDy_M">Obejrzyj pełny zwiastun</a> · <a href="https://youtu.be/7Fz8qDitg4s">60 sekund rozgrywki</a> · <a href="/pl/press/moving-oasis/#trailer">Pobierz MP4</a></p>
       </div>
     </section>
 
@@ -190,18 +203,20 @@ footer .wrap{padding-block:0}
           <li>Gra jednoosobowa</li><li>PC i Steam Deck</li><li>Mysz, klawiatura lub kontroler</li><li>Angielski i polski</li>
         </ul>
       </div>
-      <img class="tall" src="/img/moving-oasis-tall.jpg" alt="Grafika promocyjna Moving Oasis. Turkusowy czołg z reflektorami jak przyjazne oczy odpycha maź obok grzybowych wież i zardzewiałego statku.">
+      <img class="tall" src="/press/moving-oasis/art/moving-oasis-tall.jpg?v=20261230" alt="Grafika promocyjna Moving Oasis" width="748" height="896" loading="lazy">
     </section>
 
     <section class="wrap" aria-label="Zrzuty ekranu z Moving Oasis">
       <h3 class="gallery-title">Moving Oasis · Zrzuty ekranu</h3>
-      <div class="shots">
-        <a href="/img/screens/wash-goo.jpg"><img src="/img/screens/wash-goo.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Czołg toruje sobie strumieniem wody drogę przez czarną maź."></a>
-        <a href="/img/screens/green-oasis.jpg"><img src="/img/screens/green-oasis.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Czołg podlewa zieloną oazę. Cienki strumień łączy grzybową osadę i staw, palmę, niebieskie krzewy i źródło pod skałą."></a>
-        <a href="/img/screens/oasis-town.jpg"><img src="/img/screens/oasis-town.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Pas zieleni prowadzi od osady i stawu do źródła pod skałą. Obok są niebieskie krzewy i czołg."></a>
-        <a href="/img/screens/town-ring.jpg"><img src="/img/screens/town-ring.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Nocą pierścień czarnej mazi zaciska się wokół grzybowej osady. Z ciemności wyłaniają się świecące kształty."></a>
-        <a href="/img/screens/night-swarm.jpg"><img src="/img/screens/night-swarm.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Fioletowe sylwetki nadciągają w stronę grzybowej osady. Czołg odpiera je strumieniem wody."></a>
-        <a href="/img/screens/headlights.jpg"><img src="/img/screens/headlights.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Reflektory czołgu rozcinają mrok, gdy ten zrasza grzybową osadę."></a>
+      <div class="shots oasis">
+        <a href="/press/moving-oasis/screenshots/01.jpg"><img src="/press/moving-oasis/screenshots-thumbs/01.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Strumień wody zatrzymuje wysokiego stwora przed osadą."></a>
+        <a href="/press/moving-oasis/screenshots/02.jpg"><img src="/press/moving-oasis/screenshots-thumbs/02.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Wachlarz wody zmywa czarną maź z piasku."></a>
+        <a href="/press/moving-oasis/screenshots/03.jpg"><img src="/press/moving-oasis/screenshots-thumbs/03.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Grzybowa osada świeci po zmroku."></a>
+        <a href="/press/moving-oasis/screenshots/04.jpg"><img src="/press/moving-oasis/screenshots-thumbs/04.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Czołg walczy na skraju oazy."></a>
+        <a href="/press/moving-oasis/screenshots/05.jpg"><img src="/press/moving-oasis/screenshots-thumbs/05.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Wzdłuż wody na wydmach wyrastają rośliny."></a>
+        <a href="/press/moving-oasis/screenshots/06.jpg"><img src="/press/moving-oasis/screenshots-thumbs/06.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Czołg polewa kadłub osiadłego na mieliźnie tankowca."></a>
+        <a href="/press/moving-oasis/screenshots/07.jpg"><img src="/press/moving-oasis/screenshots-thumbs/07.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Zielona ścieżka łączy dwie grzybowe osady."></a>
+        <a href="/press/moving-oasis/screenshots/08.jpg"><img src="/press/moving-oasis/screenshots-thumbs/08.jpg" width="800" height="450" loading="lazy" decoding="async" alt="Reflektory wyławiają z ciemności sylwetkę stwora."></a>
       </div>
     </section>
 
@@ -321,14 +336,14 @@ footer .wrap{padding-block:0}
   </main>
 </div>
 <script>
-// The current Moving Oasis reel uses the same cut and sources as the studio site.
+// Steam description clips, in store order.
 (function () {
   var box = document.querySelector('.player[data-clips]');
   var video = box.querySelector('video');
   var dots = box.querySelector('.dots');
   var clips = box.dataset.clips.split(' ');
   var labels = box.dataset.clipLabels.split('|');
-  var size = matchMedia('(max-width: 700px)').matches ? '480' : '720';
+  var size = matchMedia('(max-width: 700px)').matches ? '480' : '658';
   var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var current = 0;
   clips.forEach(function (name, index) {
@@ -340,8 +355,8 @@ footer .wrap{padding-block:0}
   });
   function show(index, play) {
     current = (index + clips.length) % clips.length;
-    video.poster = '/video/' + clips[current] + '.jpg';
-    video.src = '/video/' + clips[current] + '-' + size + '.mp4';
+    video.poster = '/video/oasis/' + clips[current] + '.jpg';
+    video.src = '/video/oasis/' + clips[current] + '-' + size + '.mp4';
     Array.from(dots.children).forEach(function (button, index) {
       button.setAttribute('aria-pressed', String(index === current));
     });
