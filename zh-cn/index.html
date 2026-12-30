@@ -61,6 +61,11 @@ p{margin:0 0 14px;max-width:62ch}
 footer{font-size:13px;color:var(--ink-soft);padding-block:28px}
 footer .wrap{padding-block:0}
 .footer-brand{display:flex;align-items:center;gap:12px;margin-bottom:16px;color:var(--teal);font:400 18px/1 var(--brand);letter-spacing:.04em}
+.secret summary{width:fit-content;cursor:pointer;list-style:none;border-radius:4px}
+.secret summary::-webkit-details-marker{display:none}
+.secret summary:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.secret summary:hover img,.secret[open] img{transform:rotate(-8deg)}
+.secret p{margin:0 0 1em;padding-left:1em;border-left:2px solid var(--teal);font-size:16px;line-height:1.6;color:var(--teal)}
 .footer-brand img{display:block;width:56px;height:56px;object-fit:contain;flex:none}
 .imprint{border-top:1px solid var(--rule);padding-top:14px}
 /* Newsletter: MailerLite's form markup and script (they validate and submit
@@ -311,8 +316,10 @@ footer .wrap{padding-block:0}
         <h2>Fungalware</h2>
         <div class="cols">
           <div>
-            <p>Fungalware 是一人游戏工作室，制作古怪又充满希望的游戏，讲述霉菌、苔藓、菌丝和生活在它们之间的小生物。</p>
-            <p>我们的游戏有《移动绿洲》和《菌盖之下》。两款游戏都用 C 和 SDL2 开发，代码与美术使用 AI 工具辅助，由开发者全程把关。</p>
+            <p>Fungalware 是一家来自波兰的迷你混合型游戏工作室。一个人，几个大语言模型，偶尔还有家人来搭把手。</p>
+            <p>大自然是我们最大的灵感来源。即使在市中心，微小的世界也无处不在。我用镜头记录身边的点点绿意、藏在眼皮底下的菌菇，还有从缝隙里冒出来的奇妙生命。</p>
+            <p>我们一起做自己也想玩的游戏。</p>
+            <p><em>万物相连。</em></p>
           </div>
           <div>
             <h3>联系</h3>
@@ -328,7 +335,11 @@ footer .wrap{padding-block:0}
 
     <footer>
       <div class="wrap imprint">
-        <div class="footer-brand"><img src="/img/fungalware-logo.png" width="56" height="56" alt="" loading="lazy" decoding="async"><span>FUNGALWARE</span></div>
+        <details class="secret">
+          <summary class="footer-brand" aria-label="听听菌丝体的声音"><img src="/img/fungalware-logo.png" width="56" height="56" alt="" loading="lazy" decoding="async"><span>FUNGALWARE</span></summary>
+          <p>我只是一个媒介。<br>是万物织锦中的一根丝线。<br>是菌丝体的使者。</p>
+          <p><em>万物相连。</em></p>
+        </details>
         <p>© 2026 Fungalware。游戏仍在开发中，内容可能调整。 <a href="https://store.steampowered.com/app/4529580/Moving_Oasis/?l=schinese">Steam</a> · <a href="https://x.com/fungalware">X</a> · <a href="https://www.youtube.com/@fungalware">YouTube</a> · <a href="/privacy/#zh-cn">经营者信息与隐私政策</a></p>
         <p>Fungalware，波兰 · <a href="mailto:hello@fungalware.com">hello@fungalware.com</a>.</p>
       </div>

@@ -61,6 +61,11 @@ p{margin:0 0 14px;max-width:62ch}
 footer{font-size:13px;color:var(--ink-soft);padding-block:28px}
 footer .wrap{padding-block:0}
 .footer-brand{display:flex;align-items:center;gap:12px;margin-bottom:16px;color:var(--teal);font:400 18px/1 var(--brand);letter-spacing:.04em}
+.secret summary{width:fit-content;cursor:pointer;list-style:none;border-radius:4px}
+.secret summary::-webkit-details-marker{display:none}
+.secret summary:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.secret summary:hover img,.secret[open] img{transform:rotate(-8deg)}
+.secret p{margin:0 0 1em;padding-left:1em;border-left:2px solid var(--teal);font-size:16px;line-height:1.6;color:var(--teal)}
 .footer-brand img{display:block;width:56px;height:56px;object-fit:contain;flex:none}
 .imprint{border-top:1px solid var(--rule);padding-top:14px}
 /* Newsletter: MailerLite's form markup and script (they validate and submit
@@ -311,8 +316,10 @@ footer .wrap{padding-block:0}
         <h2>Fungalware</h2>
         <div class="cols">
           <div>
-            <p>Fungalware is a one-person games studio making strange, hopeful games about living things: mould, moss, mycelium and the creatures that live in between.</p>
-            <p>Our games are Moving Oasis and Under the Cap. They are made in C with SDL2, with help from AI tools for code and art, all directed by hand.</p>
+            <p>Fungalware is a tiny hybrid game studio from Poland. One human, a few large language models, and occasionally a little help from family.</p>
+            <p>Nature is our biggest inspiration. Even in the heart of a city, tiny worlds are everywhere. I photograph the little patches of green around me, the fungi hiding in plain sight, and the curious things growing between the cracks.</p>
+            <p>Together, we make games we'd love to play.</p>
+            <p><em>It's all connected.</em></p>
           </div>
           <div>
             <h3>Contact</h3>
@@ -328,7 +335,11 @@ footer .wrap{padding-block:0}
 
     <footer>
       <div class="wrap imprint">
-        <div class="footer-brand"><img src="img/fungalware-logo.png" width="56" height="56" alt="" loading="lazy" decoding="async"><span>FUNGALWARE</span></div>
+        <details class="secret">
+          <summary class="footer-brand" aria-label="Listen to the mycelium"><img src="img/fungalware-logo.png" width="56" height="56" alt="" loading="lazy" decoding="async"><span>FUNGALWARE</span></summary>
+          <p>I am just a conduit.<br>One thread in the fabric of creation.<br>An agent of the mycelium.</p>
+          <p><em>It's all connected.</em></p>
+        </details>
         <p>© 2026 Fungalware. Games in development; features may change. <a href="https://store.steampowered.com/app/4529580/Moving_Oasis/">Steam</a> · <a href="https://x.com/fungalware">X</a> · <a href="https://www.youtube.com/@fungalware">YouTube</a> · <a href="privacy/">Business details and privacy</a></p>
         <p>Fungalware, Poland · <a href="mailto:hello@fungalware.com">hello@fungalware.com</a>.</p>
       </div>
